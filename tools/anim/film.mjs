@@ -1,0 +1,8 @@
+// Contact sheets of real frames. node tools/anim/film.mjs out.jpg "Creature Clip" "Creature Clip 0,.2,.5" "Creature Guard@.3|Chant@.5" ...
+import http from 'http'; import fs from 'fs'; import path from 'path'; import { createRequire } from 'module'
+const nm = process.env.MODULES || 'node_modules', { chromium } = createRequire(import.meta.url)('playwright'), root = path.resolve(import.meta.dirname, '../..'), types = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json' }
+const srv = http.createServer((q, s) => { const u = decodeURIComponent(q.url.split('?')[0]), f = u.startsWith('/nm/') ? path.join(nm, u.slice(4)) : path.join(root, u); fs.readFile(f, (e, d) => e ? (s.writeHead(404), s.end()) : (s.writeHead(200, { 'content-type': types[path.extname(f)] || 'application/octet-stream' }), s.end(d))) }).listen(0)
+const [out, ...want] = process.argv.slice(2), cols = +(process.env.COLS || 8), even = Array.from({ length: cols }, (_, i) => i / (cols - 1)), rows = want.map(w => { const [n, c, t] = w.split(' '); if (c.includes('@')) return [n, null, c.split('|').map(x => { const [k, u] = x.split('@'); return [k, +u] })]; return [n, c, t ? t.split(',').map(Number) : even] })
+const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] }), p = await b.newPage(); p.on('pageerror', e => console.error(e.message)); p.on('console', m => m.type() === 'error' && console.error(m.text()))
+await p.goto(`http://localhost:${srv.address().port}/tools/anim/film.html?s=${process.env.SIZE || 190}`); await p.waitForFunction('window.ready')
+fs.writeFileSync(out, Buffer.from((await p.evaluate(([r, c]) => film(r, c), [rows, cols])).split(',')[1], 'base64')); await b.close(); srv.close()

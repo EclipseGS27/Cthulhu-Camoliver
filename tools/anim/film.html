@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#15171c}canvas{display:block}</style><script type=importmap>{"imports":{"three":"/nm/three/build/three.module.js","three/addons/":"/nm/three/examples/jsm/"}}</script>
+<script type=module>
+import * as T from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+const S = +(new URLSearchParams(location.search).get("s") || 190); let r, sheet, g
+const moves = await (await fetch('/assets/models/moves.json')).json()
+// rows: [[creature, clip, times[] as fractions of the clip]], or [creature, null, [[clip, fraction], ...]]
+window.film = async (rows, cols) => {
+  r ??= new T.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); r.setSize(S, S); r.toneMapping = T.ACESFilmicToneMapping
+  sheet = document.createElement('canvas'); sheet.width = S * cols; sheet.height = S * rows.length; g = sheet.getContext('2d'); g.font = '13px sans-serif'; let last, m, sc, mix, cam
+  for (const [y, [name, clip, ts]] of rows.entries()) {
+    if (name !== last) { m = await new GLTFLoader().loadAsync(`/assets/models/${name}.glb`); last = name; sc = new T.Scene(); sc.background = new T.Color('#596273'); sc.add(m.scene, new T.HemisphereLight('#dfe8ff', '#6a5a4a', 2.2)); const l = new T.DirectionalLight('#ffe6c0', 3.2); l.position.set(2, 3, 2.5); sc.add(l)
+      const f = new T.Mesh(new T.CircleGeometry(1.1, 40), new T.MeshStandardMaterial({ color: '#3d4350' })); f.rotation.x = -Math.PI / 2; sc.add(f); m.scene.traverse(o => { o.frustumCulled = false }); const b = 1.0; cam = new T.OrthographicCamera(-b * .86, b * .86, b * 1.38, -b * .34, .1, 20); cam.position.set(3, 1.35, 4.2); cam.lookAt(0, .15, 0); mix = new T.AnimationMixer(m.scene) }
+    if (!clip) { for (const [x, [c, u]] of ts.entries()) { mix.stopAllAction(); const k = T.AnimationClip.findByName(m.animations, c); if (!k) continue; const a = mix.clipAction(k); a.reset(); a.setLoop(T.LoopOnce); a.clampWhenFinished = true; a.play(); mix.setTime(u * k.duration * .9999); r.render(sc, cam); g.drawImage(r.domElement, x * S, y * S); g.fillStyle = '#fff'; g.fillText((x ? '' : name + ' ') + c, x * S + 5, y * S + 15) } continue }
+    mix.stopAllAction(); const c = T.AnimationClip.findByName(m.animations, clip); if (!c) { g.fillStyle = '#f55'; g.fillText(name + ' has no ' + clip, 4, y * S + 20); continue }
+    const a = mix.clipAction(c); a.setLoop(T.LoopOnce); a.clampWhenFinished = true; a.play()
+    for (const [x, u] of ts.entries()) { a.reset(); a.play(); mix.setTime(u * c.duration * .9999); r.render(sc, cam); g.drawImage(r.domElement, x * S, y * S); g.fillStyle = '#fff'; g.fillText(x ? (u * c.duration * (clip === 'Idle' ? moves[name].idle : 1)).toFixed(2) + 's' : `${name} ${clip}`, x * S + 5, y * S + 15) } }
+  return sheet.toDataURL('image/jpeg', .82) }
+window.ready = 1
+</script>
