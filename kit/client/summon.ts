@@ -1,6 +1,6 @@
 // The awakening of a Great Old One: a seven second scene on the board itself. Each god tears its own way into the world.
 import * as THREE from 'three';
-import type { UnitType } from '../src/engine/data';
+type UnitType = string;
 
 type Ground = 0 | 1 | 2 | 3 | 4; // whirlpool, void, bleeding cracks, the wind's sign, the golden court
 interface Rite {

@@ -16,5 +16,5 @@ File prefixes: GC Drowned, BG Horned, YS Masked, CC Faceless, WW Hungry, SL Slee
 ## Left out on purpose
 
 - **`reference/`**: board scans and the Tabletop Simulator files. That art belongs to Petersen Games.
-- **Music and sound effects**: licensed, not made for the project, and this repository is public. Sources are listed in `cthulhu-wars/tools/sfx.md`.
+- **Music and sound effects**: licensed, not made for the project, and this repository is public. Sources are listed in `cthulhu-wars/tools/sfx.md`. `node tools/audio.mjs <cthulhu-wars checkout>` copies them into `assets/audio/`, which git ignores. The menu music is "Incantation" by Scott Buckley, CC BY 4.0, and is credited in the game.
 - **`art-source/`** (201 MB): the full-size paintings behind these files.

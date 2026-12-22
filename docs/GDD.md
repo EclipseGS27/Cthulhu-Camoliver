@@ -399,8 +399,8 @@ The first aspect always answers. The second needs 2 bottles of ink poured into g
 
 | Cult | Human power | God | God power |
 | --- | --- | --- | --- |
-| **The Drowned** · start | *Tide.* Once per fight, push every enemy out one ring | Cthulhu | *Dream.* Each round one human sleeps: they see their hand, but play only 2 cards |
-| **The Horned** · start | *Offering.* Lose 4 Vigor to heal a friend for 8 | Shub-Niggurath | *A Thousand Young.* A Ghoul claws up each round. Every third one is a Dark Young |
+| **The Drowned** · start | *Tide.* Once per fight, push every enemy out one ring | Cthulhu | *Dream.* Each round one human sleeps: they see their hand, but play only 1 card |
+| **The Horned** · start | *Offering.* Lose 4 Vigor to heal a friend for 8 | Shub-Niggurath | *A Thousand Young.* Two Ghouls claw up each round. Every third round, one is a Dark Young |
 | **The Masked** · start | *Cue.* Hold back a card. Next round it plays free | Hastur | *Do Not Say It.* He names a Sign. Anyone who plays it takes 5 |
 | **The Faceless** · Vault 1 | *Mimic.* Copy the last card a friend played | Nyarlathotep | *Your Face.* He fights with copies of the best card from each human deck |
 | **The Hungry** · Vault 2 | *Hunger.* Under half Vigor, your attacks do 4 more | Ithaqua | *The White Distance.* Humans cannot help each other two rounds in a row |
@@ -641,6 +641,21 @@ Each step has one question to answer. If the answer is no, fix it before moving 
 | **4. The full night** | 3 regions, all four finales, relics, crossroads | Is a run 35 minutes, and does the third region feel dark? |
 | **5. Content** | All 7 cults and regions, 170 cards, the story | Are all 7 gods chosen? |
 | **6. Launch** | Demo, store page, trailer | The trailer is one shot: a real group, in the dark, for twelve seconds |
+
+### Where the solo test stands
+
+Built, in `game/`. It plays one region in one night, so some numbers differ from the full game:
+
+| | Full game | Solo test |
+| --- | --- | --- |
+| Wax | 36 | 20 for the region |
+| Whispers | One per region fight | 3 |
+| Boss Vigor | Not set yet | 230 before each god's own adjustment, plus 16 for every gift anyone took |
+| Lone god Vigor | 110, plus 15 per gift | 220, plus 35 per gift, before each god's own adjustment |
+| A god's round | 2 cards, 4 Nerve | 3 cards, 6 Nerve |
+| Who can turn | Everyone | At most one |
+
+Bots, 3000 nights for each finale: 55% wins against the boss (target 60%), 54% for a lone god (target 55%). A lone god with no gifts wins about 43%, and with three gifts about 73%. All of this is bots against bots. Whether a person feels tempted is still open.
 
 ### The solo test must prove
 

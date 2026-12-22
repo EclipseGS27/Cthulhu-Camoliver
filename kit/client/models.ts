@@ -90,7 +90,7 @@ export class Creature {
   static loose = true;
   private owed = 0; private rest = false;
   root: THREE.Object3D; length: Record<string, number> = {}; readonly hits: number[];
-  private mixer: THREE.AnimationMixer; private acts: Record<string, THREE.AnimationAction> = {}; private busy = ''; private bones = new Map<string, THREE.Object3D>(); private drags: Drag[] = []; private burning = -1;
+  private mixer: THREE.AnimationMixer; private acts: Record<string, THREE.AnimationAction> = {}; private busy = ''; private rested = 'Idle'; private kept = false; private bones = new Map<string, THREE.Object3D>(); private drags: Drag[] = []; private burning = -1;
   private skin: Skin = { fury: { value: 0 }, reveal: { value: 1e3 }, flash: { value: 0 }, gone: { value: 0 }, ember: { value: new THREE.Color() }, lagOn: { value: 0 } };
   constructor(private a: Asset, height: number, color: string, still = false) {
     this.root = clone(a.scene); this.root.scale.setScalar(height); this.skin.ember.value.set(color); this.hits = a.moves.hits;
@@ -104,22 +104,27 @@ export class Creature {
     this.mixer = new THREE.AnimationMixer(this.root);
     for (const c of a.clips) { this.acts[c.name] = this.mixer.clipAction(c); this.length[c.name] = c.duration * (c.name === 'Idle' ? a.moves.idle : 1); }
     const idle = this.acts.Idle; if (idle) { idle.play(); idle.time = Math.random() * idle.getClip().duration; idle.timeScale = (.9 + Math.random() * .2) / a.moves.idle; }
-    this.mixer.addEventListener('finished', (e) => { if (this.busy && this.busy !== 'Death' && e.action === this.acts[this.busy]) { this.busy = ''; e.action.fadeOut(.28); this.acts.Idle?.reset().fadeIn(.28).play(); } });
+    this.mixer.addEventListener('finished', (e) => { if (this.busy && this.busy !== 'Death' && !this.kept && e.action === this.acts[this.busy]) { this.busy = ''; e.action.fadeOut(.28); this.acts[this.rested]?.reset().fadeIn(.28).play(); } });
   }
+  /** Any one-off clip. keep: hold its last pose until something else is asked for. */
+  act(name: string, keep = false) { if (!this.acts[name] || this.busy === 'Death') return 0; this.once(name); this.kept = keep; return this.length[name]; }
+  /** What the body does when it has nothing to do: Idle, Ready, Listen, Fading. */
+  stand(name: string) { if (!this.acts[name] || this.rested === name) return; const was = this.acts[this.rested]; this.rested = name; const now = this.acts[name].reset().setLoop(THREE.LoopRepeat, Infinity); if (this.kept) { this.acts[this.busy]?.fadeOut(.3); this.busy = ''; this.kept = false; } if (!this.busy) { was?.fadeOut(.35); now.fadeIn(.35).play(); } }
+  get doing() { return this.busy; }
   /** Show only what is below this height; anything over 900 shows it all. */
   revealTo(y: number) { this.skin.reveal.value = y; }
   attack(delay = 0, begin?: () => void) { if (!this.busy) setTimeout(() => { if (this.busy === 'Death') return; this.once('Attack'); begin?.(); }, delay); }
   /** Struck: a white flash, and a flinch unless it is in the middle of its own blow. */
-  struck(weight: number) { if (this.busy === 'Death') return; this.skin.flash.value = .5 + .5 * weight; if (this.busy !== 'Attack') this.once('Hurt'); }
+  struck(weight: number) { if (this.busy === 'Death') return; this.skin.flash.value = .5 + .5 * weight; if (!['Attack', 'Turn', 'Enter'].includes(this.busy) && !this.kept && this.rested !== 'Fading') this.once('Hurt'); }
   /** Seconds the death takes, or 0 when the model has none. */
   die() { this.skin.flash.value = 1; this.once('Death'); return this.length.Death ?? 0; }
   /** Burn away, 0 to 1. */
   fade(k: number, ember: string) { if (this.burning < 0) this.skin.ember.value.set(ember); this.burning = k; this.skin.gone.value = k; if (k > .45) this.root.traverse((o) => { o.castShadow = false; }); }
   private once(name: string) {
-    const a = this.acts[name]; if (!a) return;
+    const a = this.acts[name]; if (!a) return; this.kept = false;
     if (this.busy && this.busy !== name) this.acts[this.busy]?.fadeOut(.06);
     this.busy = name; a.reset().setLoop(THREE.LoopOnce, 1); a.clampWhenFinished = true; const quick = name === 'Attack' ? .12 : .035;
-    this.acts.Idle?.fadeOut(quick); a.fadeIn(quick).play();
+    this.acts[this.rested]?.fadeOut(quick); a.fadeIn(quick).play();
   }
   /** Where a joint is now, or a point beyond it along the limb (reach, in heights). */
   bone(name: string, reach = 0, out = new THREE.Vector3()) {
