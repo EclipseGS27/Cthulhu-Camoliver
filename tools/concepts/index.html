@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf8"><title>Concept shots</title>
+<style>
+@font-face{font-family:Fell;src:url(/fonts/im-fell-english-sc/files/im-fell-english-sc-latin-400-normal.woff2)}
+@font-face{font-family:Ale;src:url(/fonts/alegreya/files/alegreya-latin-400-normal.woff2)}
+@font-face{font-family:Sans;font-weight:400;src:url(/fonts/alegreya-sans/files/alegreya-sans-latin-400-normal.woff2)}
+@font-face{font-family:Sans;font-weight:700;src:url(/fonts/alegreya-sans/files/alegreya-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;background:#040403;overflow:hidden;color:#e8dcc0;font:20px/1.35 Ale;position:relative}
+canvas{position:absolute;inset:0}#ui{position:absolute;inset:0}#ui>*{position:absolute}
+.vig{inset:0;background:radial-gradient(ellipse at 50% 48%,transparent 48%,#000c 100%)}
+h1,h2,.fell{font-family:Fell;font-weight:400}
+.card{width:226px;height:330px;background:url(/assets/hud/ui/vellum.webp) center/100% 100%;color:#2b1d10;text-align:center;padding:40px 24px 0;filter:drop-shadow(0 10px 14px #000c)}
+.card.god{background:linear-gradient(#0b0907cc,#0b0907cc),url(/assets/hud/ui/leather.webp) center/cover;color:#e9d7b0;border:14px solid;border-image:url(/assets/hud/ui/frame.webp) 60 fill stretch;padding:30px 10px}
+.card h3{font:400 23px/1 Fell;margin-bottom:6px}.card img.art{height:112px;display:block;margin:4px auto 6px}.card p{font:17px/1.2 Ale}
+.card .cost{position:absolute;left:-14px;top:-12px;width:54px;height:54px;background:url(/assets/hud/ui/token.webp) center/contain no-repeat;font:700 26px/54px Sans;color:#3b1408}
+.card .sign{position:absolute;right:-8px;top:-8px;width:44px;height:44px;background:url(/assets/hud/ui/socket.webp) center/contain no-repeat}.card .sign img{width:28px;margin:8px}
+.card.god h3{font-size:20px}.card.god .cost{color:#7c0d08}
+.plate{background:url(/assets/hud/ui/cartouche.webp) center/100% 100%;display:flex;align-items:center;gap:12px;padding:0 44px}
+.plate img{height:58px}.plate b{font:400 24px/1 Fell;display:block}.plate span{font:700 20px Sans}
+.intent{display:flex;align-items:center;gap:5px;font:700 30px Sans;text-shadow:0 0 8px #000,0 0 3px #000;transform:translate(-50%,-50%)}.intent img{height:44px}
+.btn{background:url(/assets/hud/ui/btn.webp) center/100% 100%;font:26px/1 Fell;display:flex;align-items:center;justify-content:center;text-align:center;color:#e8dcc0}.btn.red{background-image:url(/assets/hud/ui/btn-red.webp)}
+</style><div id="ui"></div>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script><script type="module" src="shots.js"></script>
