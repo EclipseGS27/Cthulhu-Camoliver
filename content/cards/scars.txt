@@ -1,0 +1,9 @@
+# Scars. Dead cards you carry after Fading. They take up room and cannot be played, but none of them is only bad.
+Shaking Hands | When you draw this, your first card this round costs 1 more. When you help a friend, burn this. | GCa Fall .3
+Missing Finger | You cannot hold more than 6 cards. While this is in your hand, your Blades deal 1 more. | BGa Fall .4
+The Smell of the Sea | When you draw this, you move one ring at random. | GCp Fall .5
+A Tune You Cannot Stop | When you draw this, it plays the Sign of the last card you played. It counts toward a Chorus. | YSa Listen .3
+Cold Spot | While this is in your hand, you cannot be healed. When a friend stands in your ring, burn this. | WWa Fading .35
+Wrong Shadow | While this is in your hand, enemies in the Dark can target you. You can see their plans. | CCa Fading .4
+Something Followed You | Each time you draw this, it grows by 1. At 3, burn it and a Ghoul arrives. | SLa Fading .6
+You Remember It Differently | Friends see a different name on this card. | OWa Fading .5

@@ -1,0 +1,32 @@
+# Relics. After each guardian the table is offered three, takes one, and decides together who holds it.
+# If the holder turns, the relic turns with them. name | while a human holds it | if its holder is a god | prop or icon | start or unlock
+Sea God Idol | Every Chorus also gives all three 3 Guard. | Every Chorus the humans make gives you 6 Guard. | Sea_god_idol | start
+The Grimoire | The holder starts each fight with 1 more card. | You lay three cards each round. The third has no Sign. | Grimoire | start
+Somebody's Skull | The holder can ask it one yes or no question each region. It is right 3 times in 4. | Ask it which human is holding a Ward. It is always right. | Skull | start
+A Pile of Bones | When an enemy dies, whoever has the least Vigor heals 3. | When a human starts Fading, summon a Ghoul. | Bone_pile | start
+The Small Gate | Once per fight, two friends swap hands for a round. | Once per finale, swap your hand with a human's. | Gate_A | start
+The Other Gate | The holder may stand in any ring without moving. | Attacks from the Edge miss you. | Gate_B | start
+Desecrated Token | The first gift anybody takes each region leaves a louder trace. | You begin with 3 Guard for each gift taken at the table. | Desecration_token_1 | start
+A Second Candle | Once per run, light it: the candle gains 6 wax. | Once per finale, put it out: the humans cannot see your Signs for 2 rounds. | ritual | start
+Three Matching Rings | When all three share a ring, everyone draws 1. | When both humans share a ring, deal 4 to each. | sign | start
+The Loaded Die | Once per fight, reroll whom an enemy targets. | Once per round, choose who a random effect hits. | fit | start
+A Chipped Cup | The first heal each fight is shared by all three. | The first heal the humans make each round heals you as well. | heart | start
+Tide Chart | You see where enemies will move next round. | You see where the humans will move next round. | wave | start
+The Prompter's Bell | The second card of a Chorus costs 1 less. | The second card of a Chorus costs 1 more. | summon | start
+Black Ribbon | Once per fight, burn a Scar in the holder's hand. | Every Scar in the human decks deals 3 to them when drawn. | miss | start
+The Ledger's Last Page | You see how many of tonight's gifts were taken in total. Not by whom. | You begin with 5 Vigor for every night this group has betrayed each other, up to 25. | log | start
+Goat Bell | When the holder is healed, a friend gains 2 Guard. | Your young have 4 more Vigor. | BG | start
+A Warm Stone | At the end of each fight the holder heals 4. | Heal 4 at the end of every round you were not attacked. | DemandSacrifice | start
+Frozen Lantern | One enemy in the Dark always shows its plan. | One human's hand is always visible to you. | IceAge | start
+The Yellow Ticket | Once per region, skip a fight. It is waiting for you at the guardian. | Once per finale, skip a round. Everything you laid still happens. | HeWhoMustNotBeNamed | unlock
+Mirror With No Back | The holder may copy one inked card each fight. | The first time you are hit for 12 or more, the attacker takes it too. | moon | unlock
+A Jar of Wind | Once per fight, move everyone one ring. | At the start of each round, move one human. | ArcticWind | unlock
+The Fourth Cup | When you rest, a fourth cup is on the table. Drink it: heal 10 and hear a whisper out loud. | Once, offer the cup to a human. If they drink, you both heal 15. | cult | unlock
+Loose Tooth | The holder's first Blade each fight deals 5 more. | Your first Blade each round heals you for 3. | Necrophagy | unlock
+Unsent Letter | Each player may pass 2 notes a region. | You read the last note each human sent. | rules | unlock
+The Toad's Ring | If nobody plays a card for 5 seconds, everyone gains 1 Guard. Once per round. | If you lay only one card, it costs 0. | SL | unlock
+Broken Metronome | The round 8 doubling in the finale starts one round later. | It starts two rounds earlier. | undo | unlock
+A Key That Fits Nothing | At a crossroads, see what the other road was. | See the humans' next cards before you lay yours, once per finale. | gate | unlock
+Nail From the Door | Enemies cannot pull or push the holder. | You cannot be staggered. | ThirdEye | unlock
+Someone's Wedding Ring | Two players wear it. When one would start Fading, the other may pay 10 Vigor instead. | It breaks. The human who wore the other half starts with 10 more Vigor. | Passion | unlock
+The Dealer's Glove | Once per run, swap one of your cards with one from the reward pile. | Once per finale, change the Sign on a card you already laid. | claw | unlock

@@ -1,0 +1,21 @@
+# The Sleeping. They do nothing, on purpose, and it is terrifying when it pays.
+1 W s | Doze | Gain {4/6} Guard. Gain {2/3} more for each unspent Nerve. | SLp Guard | Roll Over | Gain {7/10} Guard. If you are asleep, gain 5 more. | Tsa Enter .3
+1 B s | Slow Hand | Deal {5/7}. Deal {2/3} more each round you hold this. | SLa Attack .43 | Slow Hand | Deal {5/7} to a human. Deal {3/4} more each round you hold this. | Tsa Attack .32
+0 C c | Five More Minutes | Your unspent Nerve carries over twice. [+ Draw 1.] | SLa Listen | Five More Minutes | Do nothing. Next round, gain {2/3} Nerve. | Tsa Gloat .5
+1 H c | Warm Milk | A friend heals {5/8}. If they play no more cards this round, they heal {5/8} more. | SLp Help & YSa Fading .6 | Warm Milk | A human heals 4 and plays {1/2} fewer cards next round. | Serp Trick .4
+1 C c | Think It Over | Draw {2/3}. You cannot play them this round. | SLp Chant | Let Them Think | Lay one card face up. If they beat it, draw {2/3}. | Wiz Ready
+1 W c | Heavy Blanket | A friend gains {9/13} Guard. They play one less card. | SLa Help & CCa Guard .5 | Heavy Blanket | A human is Shaken {4/6} for 2 rounds. | Form Attack .4
+2 B c | Drop the Idol | Deal {11/16}. | SLp Attack .45 | Sit on Them | Deal {12/17} to a human. They cannot change rings next round. | Tsa Attack .6
+0 W c | Not My Problem | Pass an attack on you to another enemy. It deals {half/full} damage. | SLa Back | Not My Problem | The next attack on you hits a random human instead. [+ Gain 4 Guard.] | Tsa Lay .55
+1 B c | Toad's Tongue | Deal {5/7}. Pull it in one ring. If you have unspent Nerve, draw 1. | SLa Attack .5 & Form Stagger .2 | Toad's Tongue | Deal {6/9} to a human. Take a card from their hand until next round. | Form Attack .6
+1 H c | Long Bath | Heal {3/5} each round for 3 rounds. | SLp Stay | Long Bath | Heal {4/6} each round until you are hurt. | Form Ready
+1 C c | Old Joke | An enemy waits a round before its plan. [+ Draw 1.] | SLp Listen & Serp Stagger .3 | Old Joke | Humans see last round's plan instead of this one. [+ Draw 1.] | Wiz Trick .3
+1 W u | Compound Interest | Double your Guard. [+ Then gain 3.] | SLp Chant .6 | Compound Interest | Double the damage your next card deals. [+ It costs 1 less.] | Wiz Attack .3
+2 C u | The Long Game | In 3 rounds, all three draw 3 and gain {1/2} Nerve. | SLa Chant .65 | The Long Game | In 3 rounds, deal {16/22} to every human. | Serp Enter .5
+1 H u | Sleep It Off | Remove everything bad from a friend. They heal {4/7}. | SLp Help .55 & WWa Fall .7 | Sleep It Off | Go to sleep. Heal {8/12}. | Tsa Enter .45
+0 B u | Swat | Deal {2/3}. If this is your only card this round, deal {9/13} more. | SLa Attack .35 | Swat | Deal {4/6} to a human. If you were asleep, deal {8/12} more. | Tsa Ready
+1 C u | A Fair Price | A friend gives you a card. You give them {1/2} Nerve and draw 1. | SLa Blood & BGp Stay | A Fair Price | Offer a human 1 Light. If they take it, they skip next round. If not, draw {2/3}. | Serp Attack .4
+3 W r | Do Not Disturb | All three gain {14/19} Guard. Nobody may attack this round. | SLp Win | Do Not Disturb | Until next round, whoever hits you first takes {20/28}. | Tsa Gloat .3
+2 H r | Hibernate | Skip your next round. Then heal {20/28} and draw 3. | SLa Turn .6 | Hibernate | Sleep for 2 rounds. When you wake, deal {8/11} to every human for each round you slept. | Tsa Enter .6
+1 C r | The Oldest Bargain | This fight: unspent Nerve carries over with no limit. [+ Draw 1.] | SLp Turn .55 | The Oldest Bargain | This fight: at the end of each round, gain 1 Nerve if nobody hurt you. [+ Draw 1.] | Serp Ready
+2 B r | He Turned Over in His Sleep | Deal {4/5} for each round this fight has lasted. | SLp Attack .4 & Wiz Stagger .1 | He Turned Over in His Sleep | Deal {4/5} to every human for each round this finale has lasted. | Tsa Attack .28

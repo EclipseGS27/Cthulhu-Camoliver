@@ -1,0 +1,22 @@
+# Forbidden cards, three for each cult. Only somebody who has won as a god has these. The human face always asks a friend to pay.
+1 B f Drowned | Not Waving | Deal {14/19}. The nearest friend takes 5. | GCa Attack .4 & YSa Back .4 | Drowning | A human loses 5 Vigor each round until they play a Ward. [+ They draw 1 less.] | Shog Enter .55
+2 C f Drowned | Everyone Sleeps | All enemies and both friends skip this round. Draw {2/3}. | GCp Turn .7 | Everyone Sleeps | One human skips next round. [+ Draw 1.] | Cth Gloat .7
+0 W f Drowned | The Deep Gives Back | Gain {6/9} Guard for each Fading friend. | GCp Fading .5 & GCa Fading .2 | The Deep Gives Back | Bring back one card you burned this finale. [+ It costs 1 less.] | Cth Caught .55
+0 H f Horned | First Born | A friend loses 6 Vigor. Gain {2/3} Nerve. | BGp Blood .33 & CCa Fall .5 | First Born | Lose {12/8} Vigor. Summon a Dark Young. | Dark Enter .4
+2 H f Horned | Eat Well | Heal {5/7} for each time a friend was hurt this fight. | BGa Win .5 | Eat Well | Heal {10/14} for each human under half Vigor. | Shub Gloat .5
+1 B f Horned | Mother Knows | Deal {5/7} for each friend standing behind you. They are targeted next. | BGp Attack .55 & BGa Back .6 | Mother Knows | Your young attack the friend you healed most. They deal {2/4} more. | Shub Caught .55
+1 C f Masked | A Better Part | A friend's best card is yours this fight. They draw {1/2}. | YSa Turn .75 | A Better Part | Take a human's cult power for {2/3} rounds. | King Caught .5
+2 B f Masked | Kill the Author | Deal {18/25}. In 2 rounds, a random friend takes 10. | YSp Attack .6 | Kill the Author | Deal {15/21} to whoever wrote the last note. | King Attack .43
+0 W f Masked | It Was Only a Play | Undo everything that happened to you this round. The enemies hit a friend instead. [+ Draw 1.] | YSp Fall .6 | It Was Only a Play | Once a finale: go back to the Vigor you had {2/3} rounds ago. | Hast Enter .62
+1 C f Faceless | It Was Them | An enemy now targets a friend instead of you. Draw {2/3}. | CCa Stay .5 & BGa Listen | It Was Them | Tell the table one true thing about a human's gifts. Deal {6/9} to them. | Nyar Gloat .5
+2 B f Faceless | Three of a Kind | Play the last card each friend played. It hits them too, for {half/a quarter}. | CCp Attack .43 | Three of a Kind | Play three copies of the last card a human played. Each has {half/full} strength. | Nyar Attack .45
+0 H f Faceless | Forget My Face | Remove one trace of a gift you took. Lose {5/2} Vigor. | CCp Fading .5 | Forget My Face | Heal {4/6} for each gift you took. | Nyar Caught .1
+1 B f Hungry | After You | Deal {10/14}. Deal 10 more if a friend is Fading. | WWp Attack .48 & GCa Fading .35 | After You | Deal {10/14} to a human. If they start Fading, take another turn. | Rhan Attack .28
+0 H f Hungry | Long Pig | Take {8/12} Vigor from a friend who is not Fading. | WWa Blood .7 & SLa Fall | Long Pig | Heal {15/22} if a human is Fading. | Rhan Ready
+2 W f Hungry | Nobody Is Coming | Gain {18/25} Guard. Friends cannot be helped this round. | WWp Stay | Nobody Is Coming | Bringing a human back costs {double/triple} Light this finale. | Ith Gloat .75
+0 C f Sleeping | Let Them Fight | Skip this round. Next round, gain {3/4} Nerve. | SLa Stay | Let Them Fight | Two humans must target each other or lose {8/12} Vigor. | Tsa Caught .5
+3 B f Sleeping | Wake Him | Deal {30/40}. The candle loses 2 wax. | SLp Attack .5 & SLa Back .5 | Wake Him | Wake. Deal {9/12} to every human for each round you slept, up to 4. | Tsa Attack .5
+1 W f Sleeping | Someone Else Will Do It | A friend pays for your next card. [+ It costs 1 less.] | SLa Listen .5 & OWa Blood .4 | Someone Else Will Do It | Young, copies and helpers take all damage for you for {1/2} rounds. | Form Enter .5
+1 C f Key | I Saw You | See what one friend chose at the last whisper. Lose {6/3} Vigor. | OWa Listen .55 | I Saw You | Show the table every whisper one human accepted. Deal {4/6} to them for each. | Yog Gloat .7
+3 H f Key | This Never Happened | Bring back all three as they were at the start of the fight. Lose {10/5} Vigor for good. | OWp Turn .7 | This Never Happened | Go back to {60/75} Vigor. Once a finale. | Yog Enter .35
+1 B f Key | The Price Was Always You | Deal {20/27}. The candle picks a friend. They lose 6 Vigor. | OWa Attack .38 & CCa Fall .8 | The Price Was Always You | Deal {5/7} to a human for each run you have shared. No more than 5 count. | Yog Attack .3

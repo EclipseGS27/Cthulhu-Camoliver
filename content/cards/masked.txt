@@ -1,0 +1,21 @@
+# The Masked. They play for later. Everybody at the table knows something is coming, and not always what.
+1 B s | Dress Rehearsal | Deal {4/6}. Next round, deal {8/11}. | YSa Attack .45 | Final Act | Name a human. In 2 rounds, deal {20/28} to them. | King Attack .5
+1 W s | Behind the Curtain | Gain {4/6} Guard. Next round, a friend gains {6/9} Guard. | YSp Guard | Behind the Curtain | Lay a card face down for next round. Gain {6/9} Guard. | King Lay
+1 C c | Learn Your Lines | Choose a card in your hand. Next round it costs 0. [+ Draw 1.] | YSa Listen | Forget Your Lines | A human keeps this same hand next round. [+ Deal 4 to them.] | Hast Lay
+0 B c | Prop Knife | Deal {2/3}. Next round, put this back in your hand. | YSa Attack .3 | Real Knife | Deal {5/8} to a human. If they called your last bluff, deal {5/8} more. | Und Attack .4
+1 C c | Give the Cue | A friend's next card this round happens twice next round. [+ They draw 1.] | YSp Help & GCa Attack .3 | Steal the Scene | The next card a human plays happens for you instead. [+ Draw 1.] | Hast Ready
+1 W c | Understudy | A friend gains {6/9} Guard. If they lose it all, they draw 2. | YSa Help & GCp Back | Understudy | The next {10/15} damage you would take goes to the human you named. | Und Ready
+1 H c | Stage Blood | Heal {4/6}. Next round, heal {6/9}. | YSa Blood | Stage Blood | Pretend to lose 10 Vigor. The truth shows in {2/3} rounds. | King Caught .1
+0 C c | Prompt | Draw 1. If a friend played your named Sign, draw {1/2} more. | YSp Listen | Name It | Name a Sign. Until next round, whoever plays it takes {6/9}. | Hast Gloat .3
+1 B c | Pin the Mask | Deal {5/7}. It is Exposed {2/3}. | YSp Attack .37 & Und Stagger .15 | Peel the Face | Deal {6/8} to a human. They are Exposed {2/3}. | Bya Attack .5
+2 B c | Second Act | Deal {6/8}. If you held a card back last round, deal {8/12} more. | YSp Attack .5 | Second Act | Deal {7/10} to a human. If you laid a Blade last round, deal {7/10} more. | Und Attack .56
+1 H c | Interval | All three heal {3/5}. All three may keep one card this round. | YSa Win .5 & CCa Stay .6 | No Interval | Humans cannot keep cards this round. Deal {5/8} to every human. | Bya Trick .55
+1 W u | The Critics | An enemy that attacks this round is Shaken {5/8}. | YSp Stay | The Critics | Every human who does not attack you this round takes {8/12}. | King Gloat .5
+2 C u | Change the Script | Swap the plans of two enemies. [+ Both are Shaken 3.] | YSp Chant .6 | Change the Script | Swap your two face-down cards with two from your hand. [+ Draw 2.] | Hast Caught .5
+1 C u | Encore | Play the last card a friend played, at half strength. [+ Draw 1.] | YSa Chant .6 & YSp Win | Encore | Play your last card again. It costs {1/0}. | King Enter .5
+1 B u | Trapdoor | Next round, before the enemies act, deal {14/20}. | YSa Step .5 | Trapdoor | Choose a human. The next time they change rings, deal {14/20} to them. | Und Trick .35 & YSa Fall
+2 W u | Full House | Next round, all three gain {9/13} Guard. | YSp Win .5 | Empty House | Next round, humans start with {1/2} less Nerve. | Hast Enter .3
+3 B r | Closing Night | Deal {6/8} for each card you held back this fight. | YSp Turn .55 | Closing Night | Deal {5/7} to every human for each round this finale has lasted. | Hast Attack .5
+1 C r | The Yellow Script | This fight: Cue may be used {twice/three times} each round. | YSa Turn .62 | The Yellow Script | This fight: name a second Sign. [+ Draw 1.] | King Ready
+2 H r | He Played It Beautifully | Pretend to be Fading. Enemies ignore you for {1/2} rounds. | YSp Fading | You Played It Beautifully | A human you name may not type or ping until next round. If they do, deal {15/22} to them. | Hast Attack .33
+1 W r | No Mask? No Mask! | Turn one of your cards to its other side for this fight. [+ It costs 1 less.] | YSp Turn .42 | No Mask? No Mask! | Play a card from its human side, for yourself. [+ Draw 1.] | King Attack .35

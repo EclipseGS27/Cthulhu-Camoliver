@@ -1,0 +1,21 @@
+# The Faceless. Whatever you do well, they do next.
+1 B s | Copycat | Deal {5/8}. If the last card played was a Blade, draw 1. | CCa Attack .3 | Better Than You | Deal {6/9} to a human. Deal 4 more if they played a Blade this round. | Nyar Attack .37
+1 C s | Familiar Voice | Draw {1/2}. Your next card counts as any Sign. | CCa Listen | Familiar Voice | Your next card shows a false Sign. Draw {1/2}. | Nyar Lay
+1 W c | Borrowed Coat | Gain Guard equal to a friend's Guard. [+ Gain 3 more.] | CCa Guard & GCa Guard .7 | Borrowed Skin | Take all Guard from one human. [+ Deal 4 to them.] | Gaunt Attack .5
+0 C c | Say That Again | A friend's last card goes back to their hand. [+ It costs 1 less.] | CCp Listen & YSa Chant .3 | Say That Again | A human must play the same card again, on a friend. [+ Draw 1.] | Horror Ready
+1 B c | Two of You | Deal {3/4}. Deal it again for each different Sign played this round. | CCp Attack .36 | Two of Me | Deal {4/6} to every human. Deal {2/3} more to whoever hit you last. | Gaunt Attack .38
+1 H c | Trade Places | Swap Vigor with a friend. Both gain {4/7} Guard. | CCp Help & CCa Back | Trade Places | A human's next heal goes to you. [+ Heal 4.] | Gaunt Stagger .45
+1 W c | Nobody Here | Enemies cannot target you this round. [+ Gain 4 Guard.] | CCa Back .5 | Nobody Here | Humans cannot target you until you play a Blade. Gain {3/6} Guard. | Gaunt Trick .3
+0 B c | Cold Reading | Deal {3/5}. See what an enemy plans for the next 2 rounds. | CCp Chant .3 | Cold Reading | Deal {3/5} to a human. See one gift they took. | Horror Trick .4
+1 C c | Perfect Memory | Put a card you played last round back in your hand. [+ Draw 1.] | CCp Stay | Perfect Memory | Play a card a human played last round. [+ It deals 3 more.] | Horror Attack .37
+1 B c | Hall of Mirrors | Deal {4/6}. Every friend's next Blade deals {2/3} more. | CCp Attack .5 & CCa Attack .55 | Hall of Mirrors | Make a false copy of yourself. It vanishes when hit. [+ Make two.] | Nyar Enter .5 & Nyar Ready .4
+1 H c | Kiss on Both Cheeks | Both friends heal {4/6}. | CCa Help .5 & WWa Stay | Kiss on Both Cheeks | Deal {5/8} to the friend who healed you most. Heal the same. | Nyar Attack .55 & CCp Back
+1 W u | Guess Who | Give a friend your next card's effect too. [+ Gain 4 Guard.] | CCp Guard .5 | Guess Who | Lay a third card face down. It does nothing. [+ Or it deals 6.] | Nyar Gloat .3
+2 C u | Everybody Knows | Every friend copies your next card at half strength. [+ Draw 1.] | CCp Chant .7 & GCa Chant .3 | Everybody Knows | Show everyone the last note a human sent. [+ Deal 5 to them.] | Horror Enter .6
+1 C u | The Better Liar | The next enemy attack hits another enemy instead. [+ It deals 4 more.] | CCa Chant .3 & Gaunt Attack .3 | The Better Liar | Show a card and say what it does. If nobody calls it, do it twice. [+ Draw 1.] | Nyar Caught .55
+2 B u | Learned From the Best | Copy the strongest attack a friend made this fight. [+ It deals 4 more.] | CCa Attack .5 & BGp Attack .5 | Learned From the Best | Copy the strongest attack made on you this finale. [+ It deals 4 more.] | Gaunt Enter .5
+1 H u | Your Pain, My Pain | A friend's bleeding and Shaken move to you. Draw {1/2}. | CCa Blood & CCp Fall | My Pain, Your Pain | Everything bad on you moves to a human. [+ Gain 5 Guard.] | Polyp Attack .45
+3 C r | A Face in the Crowd | Play a copy of the top card of each friend's deck. [+ Gain 4 Guard.] | CCp Win .55 | A Face in the Crowd | Play a copy of the best card in each human's deck. [+ Gain 1 Nerve.] | Nyar Attack .22
+2 W r | Every One of Us | This fight: when a friend gains Guard from a card, you gain {2/3}. | CCa Guard .5 & BGa Guard .6 & YSa Guard .6 | Every One of You | This fight: when a human gains Guard, you gain {3/4}. | Polyp Ready
+1 B r | The Smile Slips | Deal {8/12}. If you took no gift tonight, deal {8/12} more. | CCa Turn .55 | The Smile Slips | Deal {8/11} to a human. Deal {3/4} more for each gift you took. | Nyar Enter .66
+0 C r | One Thousand Names | Draw a card from each friend's cult. They cost {1/2} less. | CCp Turn .6 | One Thousand Names | Use another god's power this round. [+ Draw 1.] | Nyar Death .4

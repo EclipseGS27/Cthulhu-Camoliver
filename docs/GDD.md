@@ -181,9 +181,11 @@ Every gift leaves one honest trace, and every trace has an innocent explanation.
 
 Chorus, relics and some cards can produce the same numbers. So a good liar needs a story, and a good friend needs to be paying attention.
 
+The full list is 24 gifts, in [`content/levels/gifts.txt`](../content/levels/gifts.txt). Every one has its trace and at least one other thing to blame it on.
+
 ### The whisperer has watched you play
 
-Lines are built from things that really happened: who took the last heal, who went quiet, who passed a note. A claim about a friend is **true two times in three**, and the game says so in the rules. It is useful enough to believe and unsafe enough to regret.
+Lines are built from things that really happened: who took the last heal, who went quiet, who passed a note. A claim about a friend is **true two times in three**, and the game says so in the rules. It is useful enough to believe and unsafe enough to regret. When several lines fit, it always uses the most specific one.
 
 > *"Bram has taken two gifts from me tonight. Will you be the only one who stayed poor?"*
 
@@ -205,6 +207,13 @@ The most important thirty seconds in the game. If this moment is not unforgettab
 ![The match is struck, and one of the three has become Hastur](img/reveal.jpg)
 
 **If all three stayed,** the match touches the wick, the candle relights, and every point of Light you earned rises out of it at once. It should be the happiest moment in the game, because for twelve seconds each of you truly did not know.
+
+### The Promise
+
+Before the last guardian, each of you may lay a hand flat on the table. That is all it does. The Ledger writes *promised* beside your name, and later it writes whether you kept it.
+
+There is no reward and no penalty. Not doing it is also an answer.
+
 
 ---
 
@@ -259,7 +268,7 @@ Real results need the real game. These are the targets we tune towards.
 
 ## 8. Embers: what one run pays
 
-Embers buy permanent unlocks.
+Embers buy permanent unlocks: options and stories, never a bigger number. The [30 unlocks and 11 god trophies](cards/embers.jpg) cost 210 Embers in all, about 50 loyal nights. Anything one of you has unlocked works for the whole table that night.
 
 | Ending | Reward |
 | --- | --- |
@@ -377,7 +386,16 @@ If betrayal is too common, raise the value of the Vault first. If it is too rare
 
 Your cult decides your starting cards, your human power and the god you might become. All of them already have an Acolyte, a High Priest and a god model.
 
-You begin each run as the **Acolyte**. After the second region you become the **High Priest** and your human power improves. The third shape is up to you.
+You begin each run as the **Acolyte**. After the second region you become the **High Priest**. The third shape is up to you.
+
+| When | You get | Choice |
+| --- | --- | --- |
+| Sit down | Your cult's power | None |
+| First guardian falls | A **rite**, a small rule that is always on | 1 of 3 |
+| Second guardian falls | High Priest: a better power, and a **vow** | 1 of 2 |
+| You turn | An **aspect**, the shape your god takes | 1 of up to 3 |
+
+The first aspect always answers. The second needs 2 bottles of ink poured into god faces, the third needs 4 (section 13). So the strongest shapes belong to people who have been planning this, and the ink they poured is a clue you could have caught. All 63 are in [`content/levels/cults.txt`](../content/levels/cults.txt), and on the cult pages linked in section 13.
 
 | Cult | Human power | God | God power |
 | --- | --- | --- | --- |
@@ -391,7 +409,7 @@ You begin each run as the **Acolyte**. After the second region you become the **
 
 **Each god asks its friends a different question.** Against Hastur you change what you play. Against Ithaqua you lose the friend beside you. Against Tsathoggua you argue about whether to wake him.
 
-**God forms** are betrayer unlocks: a new god power for a god you already have. Two of them come with their own models, the **King in Yellow** for the Masked and **Rhan-Tegoth** for the Hungry.
+**The second and third aspects are betrayer unlocks.** They appear once you have won with that god. Two of them come with their own models, the **King in Yellow** for the Masked and **Rhan-Tegoth** for the Hungry.
 
 ---
 
@@ -429,15 +447,43 @@ You visit three regions each run. The third one decides which true boss waits fo
 
 ## 13. Cards
 
-**One card is two designs.** A set of 170 cards gives 340 effects, and it costs one drafting decision instead of two.
+![The Drowned, both faces of every card](cards/drowned.jpg)
 
-| Set | Full game | First test |
+**One card is two designs.** 170 cards and 21 forbidden ones give 382 faces, and each costs one drafting decision instead of two. All of them are written, and each face has its own picture, posed and lit with the game's own figures.
+
+| Set | Cards | See them |
 | --- | --- | --- |
-| Shared cards | 30 | 12 |
-| Cult cards | 20 for each of 7 cults | 6 for each of 3 cults |
-| Forbidden cards, from betrayal | 21 | 0 |
+| Shared | 30 | [Sheet](cards/shared.jpg) |
+| Drowned, Horned, Masked, Faceless | 20 each | [Drowned](cards/drowned.jpg) · [Horned](cards/horned.jpg) · [Masked](cards/masked.jpg) · [Faceless](cards/faceless.jpg) |
+| Hungry, Sleeping, Key | 20 each | [Hungry](cards/hungry.jpg) · [Sleeping](cards/sleeping.jpg) · [Key](cards/key.jpg) |
+| Forbidden, from betrayal | 21 | [Sheet](cards/forbidden.jpg) |
+| Scars | 8 | [Sheet](cards/scars.jpg) |
+
+The first test uses 30 of them: 12 shared and 6 from each of 3 cults.
 
 **Your starting deck has 10 cards:** 4 Strike (6 damage), 4 Guard (6 Guard) and 2 cards from your cult. After each fight you pick 1 of 3, and your friends see what you were offered.
+
+### Two inks
+
+Each elite and each guardian leaves every player **one bottle of ink**, so 3 to 6 in a run. A bottle improves one face of one card. You choose which face.
+
+- Everyone sees **which card** you inked. Nobody sees **which face**.
+- Ink on the human face helps the table tonight. Ink on the god face does nothing at all until you turn.
+- It leaves honest evidence. If you inked *Strike* and it still deals 6, somebody may notice.
+
+Every other deckbuilder asks what makes your deck stronger. This asks who you are making it stronger for, and you have to answer in front of people.
+
+### Words on the cards
+
+| Word | Meaning |
+| --- | --- |
+| Bleed 3 | Lose 3 Vigor at the end of each round, then it drops by 1 |
+| Exposed 2 | The next 2 hits on it deal half as much again |
+| Shaken 2 | Its next attack deals 2 less |
+| Burn | The card is gone until the fight ends |
+| Your young | Ghouls (6 Vigor, hit for 3) and Dark Young (14 Vigor, hit for 7) |
+| Lay | Play face down with only the Sign showing |
+| A human | On a god face, anybody who is not you. That includes another god |
 
 **How to design one**
 
@@ -451,10 +497,10 @@ You visit three regions each run. The third one decides which true boss waits fo
 | Strike → Rend | 1 · Blade | Deal 6 | Deal 8 |
 | Guard → Thick Skin | 1 · Ward | Gain 6 Guard | Gain 8 Guard. Keep it |
 | Shield a Friend → Hold Them Still | 1 · Ward | Give a friend 8 Guard | That human cannot Guard this round |
-| Knife in the Dark → Knife in the Back | 1 · Blade | Deal 6. Deal 6 more if it is targeting a friend | Deal 6. Deal 6 more to the friend you healed most |
+| Knife in the Dark → Knife in the Back | 1 · Blade | Deal 6. If it is targeting a friend, deal 6 more | Deal 6 to a human. If it is the friend you healed most, deal 6 more |
 | Borrowed Heart → Kept Heart | 0 · Blood | Lose 3 Vigor. A friend gains 1 Nerve | Steal 1 Nerve from the last friend you helped |
 | Read the Stars → I Know Your Hand | 1 · Chant | Show every hidden plan this round | See one human's hand. Burn a card from it |
-| Stand Together → Stand Apart | 2 · Ward | All three gain 5 Guard | Humans cannot target each other this round |
+| Stand Together → Stand Apart | 2 · Ward | All three gain 5 Guard | Humans cannot help each other this round |
 | Last Match → Lights Out | 1 · Chant | The light reaches one ring further this fight | Humans cannot see your Signs for 2 rounds |
 | Low Tide → High Tide *(Drowned)* | 2 · Chant | Push every enemy at the Edge into the Dark | Everyone is at the Edge. Deal 9 to each |
 | Drowned Hymn → Undertow *(Drowned)* | 1 · Chant | Draw 1. The next Chorus counts double | The next Chorus the humans make is yours |
@@ -463,7 +509,13 @@ You visit three regions each run. The third one decides which true boss waits fo
 
 ### Relics
 
-Relics are small lasting rules, one after each guardian. They sit on the table as real objects: the sea god idol, the grimoire, a skull, a pile of bones. The group gets three to share, and has to decide who holds what.
+Relics are small lasting rules, one after each guardian. They sit on the table as real objects: the sea god idol, the grimoire, a skull, a pile of bones. The group is offered three, takes one, and has to decide who holds it.
+
+**A relic turns with its holder.** Each has a second rule for a god's hands. Handing somebody the best relic is a real act of trust. There are [30 of them](cards/relics.jpg), 18 from the start and 12 unlocked.
+
+### Scars
+
+When you come back from Fading you carry a Scar, a dead card that takes up room. None of the 8 is only bad, and two of them go away when you help or stand beside a friend.
 
 ---
 
@@ -501,9 +553,12 @@ There is one ending. You reach it together or you do not reach it.
 ### One look
 
 - **One light source.** The candle lights the scene. Anything you can see, you see because of it.
-- **Figures on a table.** Models stand and slide like game pieces, then come alive to strike. This is a style, and it also fits our animation set exactly: every model has Idle, Attack, Hurt and Death, and none of them has to walk.
+- **Figures on a table.** Models stand and slide like game pieces, then come alive to strike. This is a style, and it also fits our animation set exactly: nobody has to walk.
+- **Everybody acts.** On top of Idle, Attack, Hurt and Death there are 303 clips posed by hand for this game. People guard, chant in seven different ways, bleed for you, help, listen to the whisper, fade, get up again, stay and turn. Monsters have an entrance, a readable wind-up, a trick of their own and a stagger. Gods arrive, lay cards, gloat and get caught bluffing.
 - **Colour means cult.** Green Drowned, red Horned, gold Masked, blue Faceless, white Hungry, orange Sleeping, violet Key.
 - **Painted frames only.** Every panel, button and card uses the existing bronze, leather and vellum art. No plain boxes.
+
+![Some of the new clips](img/animations.jpg)
 
 ### Where your existing work goes
 
@@ -514,13 +569,13 @@ There is one ending. You reach it together or you do not reach it.
 | Gods | 9 | 7 player gods and true bosses, 2 unlockable forms |
 | Monsters | 19 | Every normal enemy |
 | Table props | 10 | Relics, Vault pieces and the room itself |
-| Painted icons | 82 | Card art, intents, Signs and cult seals |
+| Painted icons | 82 | Plans, Signs, relics, level-ups and cult seals |
 | UI frames and materials | 20 | Cards, whispers, gauges, buttons and the table |
 | Painted unit portraits | 42 | Ledger pages, cult select, the friend list |
 | Smoke, ink, splash and blast effects | 5 | Attacks, drownings and the candle dying |
 | Attack effects and summoning code | | God reveals. The summoning effect that knits a god from burning threads becomes the turn itself |
 
-**Still to make:** the candle, the room, four chairs, the Vault door, a match, the black handprint, and extra art so that no two cards share a picture. The 82 icons cannot cover 340 card faces alone.
+**Still to make:** the candle, the room, four chairs, the Vault door, a match, the black handprint, and models for the relics that only have an icon.
 
 ### Feel
 
@@ -568,7 +623,7 @@ Built on what already works in your browser version of Cthulhu Wars.
 - **Cloudflare hosts the tables.** Join by link, no account.
 - **The server keeps every secret.** Your browser never receives a friend's whisper, gift, note or choice until the reveal. A cheater reading network traffic finds nothing, not even a difference in message size or timing.
 - **Runs replay exactly** from a seed and a list of actions. That gives us bug reports, the Ledger, saved gods and overnight bot testing for free.
-- **Cards are data.** Each card is one entry with two faces, so new ones do not need new code.
+- **Cards are data.** Each card is one line with two faces, in [`content/cards`](../content/cards). `node tools/cards/build.mjs` reads every sentence and stops if it meets a rule, name or picture it does not know. 244 of the 382 faces use only the 55 shared rules.
 - **If someone leaves,** a bot takes the seat, stays loyal and finishes the run. Leaving after the reveal counts as a loss.
 - **Target:** 60 frames a second at 1080p on an RTX 3050. A normal scene is ten figures and one god.
 
@@ -611,7 +666,8 @@ Betrayals per run · win rate of each finale · Light per run · gifts per playe
 | Two sides per card is too much to read | One line per side, the god side shown on hover, and the first run uses 12 simple cards |
 | Needs three people | Bots with memories, and joining by link in seconds |
 | Win rates drift from the targets | Overnight bot matches after every balance change |
-| Finished art is not unique per card | Launch with 30 cards that are, then grow |
+| 382 faces are too many to balance by hand | The checker finds broken wording and wild prices today. Real balance needs the engine and overnight bots, so expect many numbers to move |
+| 150 sentences need a rule of their own | The other rules are shared. Build those first, and cut one-of-a-kind cards that are not worth their code |
 
 **Before selling it, settle these three:**
 
@@ -622,6 +678,8 @@ Betrayals per run · win rate of each finale · Light per run · gifts per playe
 ---
 
 ## 20. What we take from the greats
+
+The longer version, with sources, is in [`research.md`](research.md).
 
 | Game | What it proved | What we do with it |
 | --- | --- | --- |

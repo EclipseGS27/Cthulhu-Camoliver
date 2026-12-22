@@ -1,0 +1,31 @@
+# Shared cards. Anyone may be offered these.
+1 B s | Strike | Deal {6/9}. | GCa Attack .55 | Rend | Deal {8/12} to a human. | Cth Attack .44
+1 W s | Guard | Gain {6/9} Guard. | GCp Guard | Thick Skin | Gain {8/11} Guard. Keep it. | Star Trick .4
+1 W c | Shield a Friend | A friend gains {8/12} Guard. | BGa Guard & YSa Fading | Hold Them Still | A human cannot gain Guard this round. [+ Deal 4 to them.] | Dark Trick .5 & YSa Listen
+1 B c | Knife in the Dark | Deal {6/8}. If it is targeting a friend, deal {6/8} more. | OWa Attack .42 | Knife in the Back | Deal {6/8} to a human. If it is the friend you healed most, deal {6/8} more. | Nyar Attack .6 & GCa Listen
+0 H c | Borrowed Heart | Lose 3 Vigor. A friend gains {1/2} Nerve. | BGp Blood & CCa Help | Kept Heart | Steal {1/2} Nerve from the last friend you helped. | Ghoul Ready & CCa Fall
+1 C c | Read the Stars | Show every hidden plan this round. [+ Draw 1.] | CCp Chant | I Know Your Hand | See one human's hand. Burn {1/2} cards from it. | Yog Ready
+2 W u | Stand Together | All three gain {5/8} Guard. | GCa Guard .4 & YSa Guard | Stand Apart | Humans cannot help each other this round. [+ Deal 3 to every human.] | Ith Gloat .5 & GCa Back
+1 C u | Last Match | The light reaches one ring further this fight. [+ Draw 1.] | YSa Chant | Lights Out | Humans cannot see your Signs for {2/3} rounds. | Gaunt Ready
+0 C c | Look at Me | An enemy targets you instead. Gain {4/7} Guard. | WWa Chant & Ghoul Ready .2 | Look at Me | A human can only target you this round. Gain {4/8} Guard. | King Enter .72
+1 B c | Together, Now | Deal {4/6}. A friend deals {4/6}. | WWa Attack .4 & BGa Attack .45 | Take Turns | Deal {5/8} to a human, then {5/8} to the other. | Horror Attack .4
+1 H c | Bind the Wound | A friend heals {6/9}. | OWp Help & GCa Fading .5 | Pick at It | A human bleeds {4/6}. | Migo Trick .4 & BGa Fall
+1 W c | Hold the Door | Gain {4/6} Guard. Next round, gain {4/6} Guard. | SLa Guard | Close the Door | Gain {6/9} Guard. A human cannot change rings this round. | Yog Lay
+0 B c | Cheap Shot | Deal {3/5}. If a friend hit it this round, draw 1. | CCa Attack .44 | Cheap Shot | Deal {4/6} to a human. If another human already hurt them tonight, draw 1. | Mut Attack .35
+1 C c | Whispered Plan | A friend draws {2/3}. | CCa Chant & OWa Listen | Overheard | Draw {1/2}. See what a human drew this round. | Gaunt Trick .5
+2 B c | Break Its Balance | Deal {8/12}. It loses its plan. | WWp Attack .42 & Und Stagger .3 | Break Their Nerve | Deal {8/12} to a human. They lose 1 Nerve next round. | Rhan Attack .5 & WWa Back
+1 H c | Share the Pain | Move {6/10} Vigor from you to a friend. | GCp Blood & CCa Fading | Share the Pain | Deal {4/6} to every human. | Shub Attack .52
+0 W c | Step Into the Light | Gain {3/5} Guard. If you are in the Light ring, gain {3/5} more. | YSp Step | Step Out of It | Gain {3/5} Guard. If the candle is under 12, gain {4/7} more. | Horror Enter .4
+1 B u | Finish It | Deal {7/10}. If this kills it, all three draw 1. | OWp Attack .3 | Finish Them | Deal {8/12} to a human. If they are Fading, they cannot be brought back. | Wend Attack .42 & CCa Fading .7
+1 C u | Count to Three | The next Sign played this round counts twice toward a Chorus. [+ Draw 1.] | YSp Chant | Count to Two | The next Chorus this round fails. [+ Deal 5 to every human.] | Abom Trick .28
+2 H u | Give Until It Hurts | Lose {8/5} Vigor. Both friends heal 8. | SLp Blood | Take Until It Stops | Deal {6/9} to every human. Heal what you deal. | Rhan Gloat .5
+1 W u | I Owe You One | A friend gains {7/10} Guard. If they help you this fight, draw 2. | WWp Help & YSa Back | You Owe Me | Take {8/12} Guard from the last friend you helped. | Tsa Lay .3
+0 C u | Say It Out Loud | Show a card from your hand to everyone. Gain {1/2} Nerve. | GCp Chant | Say It For Them | Show one human's hand to everyone. [+ Burn a card from it.] | Hast Gloat .5
+1 B u | Return the Favour | Deal {5/7}. Deal {3/4} more for each time a friend helped you this fight. | BGa Attack .5 & Bya Stagger .25 | Return the Favour | Deal {5/7} to a human. Deal {3/4} more for each time they helped you tonight. | Nyar Gloat .65 & BGa Fall
+1 W u | Nobody Gets Left | Bring a Fading friend back with {6/10} Vigor. Burn this. | BGp Help & OWa Fading | Somebody Gets Left | Deal {6/9} to the human with the least Vigor. If they start Fading, draw 2. | Ith Attack .44 & OWa Fall
+2 C r | The Candle Remembers | The candle gains {1/2} wax. Burn this. | SLa Chant | The Candle Forgets | The candle loses {2/3} wax. | Polyp Trick .5
+0 H r | Blood Oath | All three lose 4 Vigor. All three gain {1/2} Nerve. | GCa Blood & BGa Blood .6 | Blood Price | Lose {10/6} Vigor. Gain 2 Nerve. | Shub Gloat .3
+3 B r | All or Nothing | Deal {24/32}. Lose all your Guard. | WWa Attack .5 & Star Stagger .3 | All of You | Deal {12/16} to every human. | Cth Attack .3
+2 W r | Not Tonight | This round, no friend can drop below 1 Vigor. Burn this. [+ Draw 1.] | BGp Guard & WWa Fading | Tonight | This round, humans cannot heal or gain Guard. [+ Deal 4 to every human.] | Cth Enter .72
+1 C r | A Second Opinion | Every friend shows you one card. Copy {1/2} of them into your hand. | OWp Chant & CCa Stay | A Third Opinion | Take the best card from each human's hand this round. [+ They cost 1 less.] | Nyar Ready
+0 H r | The Last Kindness | If you are Fading, both friends heal {12/18}. | YSa Fading .4 & GCa Help .4 | The Last Kindness | A human may give up. If they refuse, deal {10/15} to them. | King Gloat .3 & YSa Stay

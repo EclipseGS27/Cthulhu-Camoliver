@@ -1,0 +1,21 @@
+# The Horned. Vigor is money. They spend theirs on you, and later they spend yours.
+1 H s | Milk and Honey | All three heal {4/6}. | BGp Chant | Suckle | Heal {3/5} for each of your young. | Dark Ready
+1 B s | Thorn Whip | Deal {4/6}. It bleeds {3/4}. | BGa Attack .3 | Birth Pains | Deal {5/8} to a human. Summon a Ghoul. | Ghoul Enter .5
+0 H c | Open Vein | Lose 4 Vigor. Gain {1/2} Nerve. | BGa Blood | Open Artery | A human bleeds {3/5}. | Ghoul Attack .3
+1 W c | Bark Skin | Gain {5/8} Guard. If you lost Vigor this round, gain {5/8} more. | BGa Guard .5 | Bark Skin | Gain {5/8} Guard. Gain {2/3} more for each of your young. | Dark Enter .55
+1 H c | Nurse the Weak | Heal the friend with the least Vigor for {8/12}. | BGa Help & GCa Fading .8 | Cull the Weak | Deal {8/12} to the human with the least Vigor. | Ghoul Trick .6
+1 B c | Rut and Rage | Lose 3 Vigor. Deal {10/14}. | BGp Attack .4 | Rut and Rage | Lose 5 Vigor. Deal {13/18} to a human. | Dark Attack .4
+1 C c | Call the Herd | All three draw {1/2}. | BGp Listen | Call the Herd | Summon a Ghoul. Your young deal {1/2} more this round. | Ghoul Ready .5
+0 H c | Midwife | A friend loses 3 Vigor and draws {2/3}. | BGa Help .55 & BGp Fall | Midwife | Lose 6 Vigor. Summon {1/2} Ghouls. | Shub Enter .3
+1 B c | Gore | Deal {5/7}. If it is bleeding, deal {5/7} more. | BGp Attack .33 | Gore | Deal {7/10} to a human. If they are bleeding, heal {7/10}. | Ghoul Attack .5
+1 W c | Hide in the Flock | Gain {4/6} Guard. A friend gains {4/6} Guard. | BGa Guard .3 & BGp Back | Hide in the Flock | Your young take the next {2/3} hits for you. | Dark Stagger .1
+0 C c | Bone Dice | Lose 2 Vigor. Draw {1/2}. | BGa Listen | Feed the Litter | Kill one of your young. Draw {2/3}. | Migo Ready
+1 H u | One Flesh | You and a friend share all damage this round. Both gain {4/7} Guard. | BGp Help & BGa Stay | One Flesh | Half the damage you take this round goes to a human. [+ Gain 5 Guard.] | Shub Lay
+2 B u | Stampede | Deal {3/4} to a random enemy, five times. | BGa Step .5 | Stampede | Each of your young attacks {once/twice}. | Dark Attack .55
+1 C u | Harvest Moon | This round, healing past full Vigor becomes Guard. All three heal {3/5}. | BGp Win .6 | Blood Moon | This round, humans take damage when they would heal. [+ Every human bleeds 2.] | Migo Enter .4
+2 H u | Goat for the Table | Lose {12/8} Vigor. Bring a Fading friend back with 15 Vigor. | BGa Turn .6 & WWa Fading | Fatten Them Up | A human heals 5. Next round, deal {20/28} to them. | Migo Trick .7
+1 B u | Tooth and Nail | Deal {2/3} for each 5 Vigor you are missing. | BGa Attack .6 | Mother's Teeth | Deal {4/5} to a human for each of your young. | Ghoul Trick .4
+3 C r | The Black Mass | All three heal {8/12}. All three gain 1 Nerve. Every enemy bleeds 3. | BGp Chant .6 & GCa Chant .5 & OWa Chant | A Thousand Mouths | Summon {2/3} Ghouls. Every human bleeds 2. | Shub Enter .55
+2 H r | Take Mine | Give a friend any amount of your Vigor. They deal {4/7} more with each attack this round. | BGp Blood .7 & YSa Win | Take Theirs | Steal {10/15} Vigor from a human. | Shub Attack .4
+1 W r | The Wicker Man | This fight: when you lose Vigor on your own turn, a friend gains {3/5} Guard. | BGa Stay | The Wicker Man | This fight: when one of your young dies, deal {4/6} to every human. | Dark Trick .7
+2 C r | Iä! Iä! | This fight: Blood cards cost 1 less for all three. [+ Draw 2.] | BGp Turn .5 | Iä! Iä! | Your young become Dark Young. [+ Summon a Ghoul first.] | Shub Ready

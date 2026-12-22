@@ -1,0 +1,32 @@
+# What Embers buy. Options and stories only, never a bigger number. Whatever one of you has unlocked works for all three tonight, so nobody sits down stronger.
+# branch | name | cost | text
+Table | More Cards I | 4 | 6 new shared cards can be offered to anybody in your Circle.
+Table | More Cards II | 6 | 6 more shared cards. Your offers get wider, not stronger.
+Table | More Relics I | 4 | The Yellow Ticket, the Mirror, the Jar of Wind and the Fourth Cup can appear.
+Table | More Relics II | 6 | The Loose Tooth, the Unsent Letter, the Toad's Ring and the Broken Metronome can appear.
+Table | More Relics III | 8 | The last four relics can appear.
+Table | Stranger Crossroads | 5 | 10 new crossroads. Two of them can only be solved by all three of you.
+Table | The Long Way Round | 6 | Before a run, choose the first region yourselves.
+Table | A Harder Night | 5 | Opens Nights 1 to 5: one new rule each, for groups that win too often. Embers do not go up.
+Table | A Much Harder Night | 8 | Opens Nights 6 to 10.
+Table | House Rules | 6 | Change one rule for a run. Three candles, no notes, everyone is Horned. These runs do not touch the Vault.
+Cultist | Second Beginning | 4 | Choose between 2 pairs of starting cult cards. Bought for each cult.
+Cultist | Third Beginning | 7 | A third pair for each cult. All pairs have the same total price in Nerve.
+Cultist | Mixed Blood | 8 | Before a run, swap one of your starter cards for a common card from another cult.
+Cultist | Your Own Scar | 3 | Choose which Scar you get the first time you fall.
+Cultist | An Extra Rite | 5 | See 4 rites instead of 3. You still pick one.
+Cultist | Red Pen | 6 | Name one card. It is never offered to you again.
+Cultist | Bookmark | 6 | Name one card. It appears once in every run.
+Cultist | Two Bottles | 6 | Once per run, trade a rest for a bottle of ink.
+Room | A Better Chair | 2 | Choose your chair. Friends can see it before they see you.
+Room | Candles | 3 | 7 candle colours, one for each cult you have played.
+Room | Something in the Corner | 3 | A record player. It plays the music of a region you have beaten.
+Room | Photographs | 4 | The last frame of every finale hangs on the wall.
+Room | Hands | 3 | 12 more gestures for the table: tap, shrug, hold out a hand, turn a cup over.
+Room | A Window | 5 | It is always raining. After a loyal win it stops, for a while.
+Ledger | Names | 2 | Carve a name under the table. It can be any name.
+Ledger | Read Back | 4 | Open any old run and see every whisper, once all three agree.
+Ledger | Portraits | 3 | Your painted portrait ages with each god you become and each one you refuse.
+Ledger | The Other Three | 6 | Reads the older Ledger you find in the first Vault.
+Ledger | Grudges | 3 | The Ledger keeps score between each pair of you. It is not always polite.
+Ledger | Last Words | 3 | What you type in the dark is written on your card backs, if you allow it.

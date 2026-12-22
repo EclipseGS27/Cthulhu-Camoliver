@@ -1,0 +1,80 @@
+# Three level-ups for each cult in every run. kind | name | text | icon or art
+# rite: pick 1 of 3 after the first guardian. vow: pick 1 of 2 when you become High Priest, on top of a better human power.
+# aspect: pick 1 when you turn. Ink spent on god faces opens the second (2 bottles) and third (4 bottles).
+[Drowned]
+power | Tide | Once per fight, push every enemy out one ring. | wave
+priest | Spring Tide | Twice per fight, push or pull every enemy one ring. | YhaNthlei
+rite | Salt Skin | The first time each round an enemy changes rings, gain 3 Guard. | shell
+rite | Undercurrent | Your attacks ignore the penalty at the Edge. | Submerge
+rite | Drowned Choir | Your Chants also heal the friend with the least Vigor for 2. | book
+vow | Vow of the Harbour | When you push an enemy away from a friend, that friend draws 1. | sail
+vow | Vow of the Trench | Enemies in the Dark take 4 more from you. Friends cannot see how much you dealt. | vortex
+aspect | Dream | Each round one human sleeps. They see their hand, but play only 2 cards. | Cth Gloat .35
+aspect | The Stars Are Right | Start with 20 less Vigor. The candle burns twice as fast, and your damage doubles from round 6. | Cth Attack .37
+aspect | He Was Always Here | The outer ring is gone. At the start of each round, choose where every human stands. | Cth Enter .56
+[Horned]
+power | Offering | Lose 4 Vigor to heal a friend for 8. | flower
+priest | Greater Offering | Lose 4 Vigor to heal a friend for 8 and give them 1 Nerve. | Passion
+rite | Thick Milk | Your healing can take a friend 6 past full Vigor. | heart
+rite | Scab Over | At the end of each round you lost Vigor, gain 4 Guard next round. | Regenerate
+rite | Red Thread | Tie yourself to a friend. When one of you is healed, the other heals 2. | BloodSacrifice
+vow | Vow of the Mother | When a friend starts Fading, you may give them half your Vigor instead. | BG
+vow | Vow of the Litter | A small goat follows you. It takes one hit each fight, and it is not clear whose side it is on. | ThousandYoung
+aspect | A Thousand Young | A Ghoul claws up each round. Every third one is a Dark Young. | Shub Enter .7
+aspect | All Mothers | Your young have the Vigor of the friends you healed. Each one is wearing a name. | Shub Lay .55
+aspect | The Womb Is Full | No young. You begin with 60 more Vigor, and heal 5 whenever a human heals. | Shub Caught .35
+[Masked]
+power | Cue | Hold back a card. Next round it plays free. | YS
+priest | Double Cue | Hold back 2 cards. Next round they play free. | Dreams
+rite | Method Actor | The first card you hold back each fight plays twice. | undo
+rite | Good Reviews | When a friend attacks an enemy you attacked, you both gain 2 Guard. | sign
+rite | Wings | Held cards still count toward the Chorus of the round you held them. | wing
+vow | Vow of the Audience | Once per fight, ask a friend a question. If they answer with an emote, both of you draw 1. | ThirdEye
+vow | Vow of the Author | At each whisper you see three offers and choose which one is yours. | rules
+aspect | Do Not Say It | He names a Sign. Anyone who plays it takes 5. | Hast Gloat .62
+aspect | The King in Yellow | A new body. Every human sees different plans, and only one of them sees the truth. | King Enter .3
+aspect | The Play Goes On | When you reach 0 Vigor, stand up again with 25 if any card is still held back. | Hast Enter .72
+[Faceless]
+power | Mimic | Once per fight, copy the last card a friend played. | ThousandForms
+priest | Perfect Mimic | Once per round, copy the last card a friend played. | Emissary
+rite | Flattery | When you copy a card, its owner draws 1. | Devolve
+rite | Spare Faces | Your first card each fight may count as any Sign. | Invisibility
+rite | Good Listener | You see the Signs in each friend's hand. | HeraldOfTheOuterGods
+vow | Vow of the Mirror | Your copies are inked if the card you copied was not. | moon
+vow | Vow of the Stranger | Once per region, your name and a friend's name swap in the log. | archive
+aspect | Your Face | He fights with copies of the best card from each human deck. | Nyar Gloat .8
+aspect | One of You Is Me | The humans see two of each other. Hitting the wrong one costs them 6 Vigor. | Nyar Enter .4
+aspect | The Howling | Every bluff that is not called deals 5 to every human. Every bluff that is called costs you 8. | Nyar Attack .3
+[Hungry]
+power | Hunger | Under half Vigor, your attacks do 4 more. | Cannibalism
+priest | Starvation | Under half Vigor, your attacks do 6 more. Once per fight, one of them happens twice. | Berserkergang
+rite | Scar Tissue | You start each fight with 2 Guard for every Scar in your deck. | pain
+rite | Lone Tracks | If no friend shares your ring, draw 1 more card. | ArcticWind
+rite | Hot Breath | When an enemy dies, heal 4 and the friend who helped heals 4. | WW
+vow | Vow of the Hearth | You cannot be healed by your own cards. Friends heal you for double. | IceAge
+vow | Vow of the Trail | Rests heal you only 4, but you leave each one with an extra bottle of ink. | Howl
+aspect | The White Distance | Humans cannot help each other two rounds in a row. | Ith Attack .36
+aspect | Rhan-Tegoth | A new body. He feeds on whoever has the most Vigor, so the healthy one is in danger. | Rhan Enter .56
+aspect | Footprints That Stop | Every third round one human is carried off, and fights you alone while the other listens. | Ith Enter .24
+[Sleeping]
+power | Patience | Unspent Nerve carries over, up to 3. | Lethargy
+priest | Deep Patience | Unspent Nerve carries over, up to 5. | CursedSlumber
+rite | Nightcap | If you play only 1 card in a round, heal 4. | Hibernate
+rite | Soft Belly | Guard you do not lose heals you for a quarter of it. | Absorb
+rite | Snore | Enemies in your ring wait a round before their first plan. | miss
+vow | Vow of the Idol | When you play no attack in a round, all three gain 4 Guard. | SL
+vow | Vow of the Slow Knife | Cards you hold for 3 rounds are free. | EnergyNexus
+aspect | Let Him Lie | He sleeps and grows stronger each round. He wakes when hurt, or when he feels like it. | Tsa Enter .15
+aspect | Room Service | Every round the humans may leave a card at his feet. If they do not, he takes two. | Tsa Attack .22
+aspect | He Was Not Asleep | Looks exactly like Let Him Lie. He sees every card the humans hold. | Tsa Enter .85
+[Key]
+power | Foresight | See your next 3 cards and reorder them. | BeyondOne
+priest | Hindsight | See your next 5 cards and reorder them. Once per fight, take back a card you just played. | gate
+rite | Marked Page | Choose a card before each fight. It is in your first hand. | fit
+rite | Two Clocks | The first card you play each round happens before anything else. | power
+rite | Spare Key | Once per region, reroll a card reward for anyone at the table. | capture
+vow | Vow of the Threshold | Once per fight, a friend may redo their whole turn. | TheyBreakThrough
+vow | Vow of the Lock | You always see how many whispers were refused in each region. You may not say it. | OW
+aspect | It Already Happened | Twice per finale, the last round happens again. | Yog Gloat .85
+aspect | All Is One | You are in all three rings. Each has its own 40 Vigor, and they must all go. | Yog Enter .42
+aspect | The Last Page | Write down the round you will win. If you are right, it cannot be stopped. If you are wrong, lose 50 Vigor. | Yog Attack .68

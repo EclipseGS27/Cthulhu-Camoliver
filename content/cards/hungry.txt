@@ -1,0 +1,21 @@
+# The Hungry. Better hurt, better alone, and they hate that about themselves.
+1 B s | Gnaw | Deal {5/7}. If you are under half Vigor, heal {3/5}. | WWa Attack .35 | Gnaw | Deal {7/10} to a human. Heal 3. | Wend Attack .3
+1 W s | Snow Blind | Gain {5/8} Guard. An enemy is Shaken {2/3}. | WWa Guard & Gnoph Stagger .3 | Whiteout | A human cannot see your cards next round. Gain {5/8} Guard. | Ith Enter .3
+1 B c | Lean Winter | Deal {6/9}. Deal 4 more if your hand is empty. | WWa Attack .6 | Lean Winter | Deal {5/7} to a human. Deal {2/3} more for each card missing from their hand. | Wend Ready
+1 H c | Break Bread | Two of you heal {6/9}. | WWa Help & GCa Stay .5 | Break Bones | A human's healing is halved for {2/3} rounds. Deal 5 to them. | Gnoph Attack .45
+0 H c | Eat Your Own | Burn a card from your hand. Heal {4/7}. | WWa Blood | Eat Theirs | Burn a card from a human's hand. Heal {4/7}. | Wend Trick .55
+1 W c | Huddle | If all three share a ring, all three gain {5/7} Guard. | WWp Guard & WWa Guard .5 & YSa Guard .35 | Scatter | Move each human to a different ring. Gain {5/8} Guard. | Ith Attack .3
+1 B c | Track the Wounded | Deal {6/8}. If it is the weakest enemy, deal {4/6} more. | WWp Attack .3 | Track the Wounded | Deal {7/9} to a human. If they are alone in their ring, deal {4/6} more. | Wend Enter .5
+1 C c | Howl Back | Every enemy is Shaken {2/3}. Draw 1. | WWp Chant | Howl | Every human is Shaken {2/4}. Draw 1. | Ith Ready
+0 B c | Frostbite | Deal {2/3}. It cannot gain Guard this round. | WWp Step | Frostbite | A human's Guard cards cost 1 more next round. [+ Deal 4 to them.] | Gnoph Trick .5
+1 W c | Bank the Fire | Gain {4/6} Guard. Keep it next round. | WWa Stay | Put Out the Fire | Gain {6/9} Guard. The candle loses 1 wax. | Gnoph Ready
+1 C c | Follow the Tracks | Draw 2. Burn {one/none} of them. | WWa Listen | Follow the Tracks | Draw 1. Draw {1/2} more if a human was not helped this round. | Wend Trick .3
+2 B u | Starving | Deal {9/13}. If you are under half Vigor, this costs 1 less. | WWa Attack .45 & Wend Stagger .1 | Starving | Deal {11/15} to a human. If you are under half Vigor, deal it to every human. | Rhan Attack .33
+1 H u | Last Tin of Food | A friend heals {8/12}. You cannot heal this round. | WWp Help .55 & BGa Fading .6 | Last Tin of Food | Two humans choose. If both want to heal, both take {12/18}. | Rhan Lay
+2 W u | Alone Out There | If no friend shares your ring, gain {14/20} Guard. | WWp Guard .5 | Alone Out There | One human leaves the table until next round. The other takes {6/9}. | Ith Lay
+1 C u | Read the Wind | Show plans in the Dark for {2/3} rounds. Draw 1. | WWp Listen | Change the Wind | Every enemy effect humans put on you moves to them. [+ Draw 1.] | Ith Enter .5
+1 B u | Bare Hands | Deal {1/2} for each Vigor you lost this round, up to 15. | WWa Fall .5 | Bare Hands | Deal {1/2} for each Vigor you lost this round to a human, up to 25. | Gnoph Attack .35
+3 B r | It Was You or Me | Deal {20/28}. The kill heals you to half. | WWp Attack .55 & Rhan Caught .06 | It Was You or Me | Deal {18/25} to the human who took the last heal. | Wend Attack .55
+2 H r | First Snow | This fight: when a friend starts Fading, you gain 2 Nerve and {8/12} Guard. | WWa Turn .55 | First Snow | This fight: when a human starts Fading, heal {15/22}. | Ith Gloat .3
+1 W r | The Cairn | Put a card under the cairn. When the fight ends, a friend gets it. Gain {8/12} Guard. | WWp Blood | The Cairn | Bury a human's best card for {2/4} rounds. | Rhan Enter .3
+2 C r | It Walks on the Wind | Take an extra {2/3} cards. Friends cannot help you this round. | WWp Turn .6 | It Walks on the Wind | For {1/2} rounds, humans cannot see each other. | Ith Attack .22

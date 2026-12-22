@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><base href="../">
+<title>Candle card book</title>
+<meta name="claude:search" content="A browsable book of every card and level-up in a co-op horror deckbuilder. Pick a cult, tap a card to turn it from its human face to its god face, and pour ink to see the upgrade. Painted vellum and black leather cards on a dark stone table, also a card gallery or card database.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Alegreya:ital,wght@0,400;0,700;1,400&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#eadfc6;--dim:#b9ab8c;--hot:#ff9a5c;--fell:"IM Fell English SC",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#080706;color:var(--ink);font:17px/1.5 Alegreya,Georgia,serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 30%,#0806057a,#080605e0 85%),url(assets/hud/ui/table.webp) center/cover;z-index:-1}
+main,header{max-width:1320px;margin:auto;padding:0 max(16px,3vw)}
+h1,h2,h3{font-family:var(--fell);font-weight:400;line-height:1.05;margin:0}
+header{padding-top:28px;text-align:center}h1{font-size:clamp(34px,5vw,52px)}header p{max-width:62ch;margin:10px auto 18px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;margin:0 auto 14px;max-width:1060px}
+nav button{display:flex;align-items:center;gap:7px;min-height:46px;padding:4px 13px;font:19px/1 var(--fell);opacity:.72}nav img{height:34px;width:34px;object-fit:contain}
+nav [aria-pressed=true]{opacity:1;color:#2b1405;padding-inline:20px;background:url(assets/hud/ui/plaque.webp) center/100% 100%}nav button:hover{opacity:1}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:26px}
+.tools button{width:min(178px,46%);height:62px;background:url(assets/hud/ui/btn.webp) center/100% 100%;font:19px/1 var(--fell)}.tools [aria-pressed=true]{background-image:url(assets/hud/ui/btn-red.webp)}
+#say{text-align:center;max-width:64ch;margin:0 auto 26px}#say h2{font-size:32px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:34px 18px;justify-items:center;padding-bottom:50px}
+.card{position:relative;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;width:248px;height:376px;color:#2b1d10;text-align:center;padding:36px 27px 0;background:url(assets/hud/ui/vellum.webp) center/100% 100%;filter:drop-shadow(0 10px 12px #000b);transition:transform .16s ease-in}
+.card.turn{transform:scaleX(.02)}
+.card h3{font-size:21px;height:42px;flex:none;display:grid;place-items:center;padding:0 6px;line-height:1}
+.pic{display:block;flex:none;height:129px;margin:3px 0 7px;background-size:800% auto;border-radius:3px;box-shadow:0 0 0 2px #6d5128,0 0 0 4px #2a1b0c,inset 0 0 18px #000}
+.card h3.two{font-size:18px}.card h3,.card p,.plate p{text-wrap:balance}.card p{margin:0;font-size:17.5px;line-height:1.16}.card p.long{font-size:15.5px;line-height:1.13}.card b{color:#a3210d}
+.cost{position:absolute;left:-9px;top:-7px;width:52px;height:52px;background:url(assets/hud/ui/token.webp) center/contain;font:700 25px/52px "Alegreya Sans",sans-serif;color:#3b1408}
+.sign{position:absolute;right:-7px;top:-7px;width:50px;height:50px;background:url(assets/hud/ui/socket.webp) center/contain no-repeat;display:grid;place-items:center}.sign img{width:28px;height:28px;object-fit:contain}
+.foot{position:absolute;left:0;right:0;bottom:25px;display:flex;justify-content:center;align-items:center}.foot img{height:32px;width:32px;object-fit:contain;opacity:.85}
+.rare{position:absolute;bottom:33px;left:148px;right:46px;font:italic 14px/1 Alegreya,serif;color:#6a4a22;white-space:nowrap;text-align:left}
+.card.god{color:#ecdcb8;background:linear-gradient(#0a0807c4,#0a0807e6),url(assets/hud/ui/leather.webp) center/cover;border:15px solid;border-image:url(assets/hud/ui/frame.webp) 60 fill stretch;padding:21px 12px 0}
+.card.god{background-clip:padding-box}.god .pic{box-shadow:0 0 0 1px #4c6a5c,inset 0 0 20px #000}.god b{color:var(--hot)}.god .cost{left:-20px;top:-19px;color:#7c0d08}.god .sign{right:-18px;top:-18px}.god .foot{bottom:6px}.god .rare{bottom:15px;left:133px;right:auto;color:#a08a5e}
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),390px));justify-content:center;gap:20px;padding-bottom:36px;max-width:1240px;margin:auto}
+.plate{background:url(assets/hud/ui/parchment.webp) center/100% 100%;color:#2b1d10;padding:34px 34px 34px;text-align:center;filter:drop-shadow(0 8px 10px #000a)}
+.plate h3{font-size:23px;margin:4px 0 6px}.plate p{margin:0;line-height:1.25}.plate p+p{margin-top:8px;padding-top:8px;border-top:1px solid #7a5c2f66}.plate>img{height:62px}.plate i{color:#6a4a22}
+.step{font:26px/1.1 var(--fell);text-align:center;margin:14px auto 16px;max-width:30ch}.step small{display:block;font:italic 17px/1.35 Alegreya,serif;color:var(--dim);margin-top:4px}
+.asp{text-align:center;color:#ecdcb8;background:linear-gradient(#0a0807c4,#0a0807e6),url(assets/hud/ui/leather.webp) center/cover;background-clip:padding-box;border:16px solid;border-image:url(assets/hud/ui/frame.webp) 60 fill stretch;padding:12px 14px 18px}.asp .pic{height:auto;aspect-ratio:3/2;margin:0 0 12px}.asp i{color:var(--hot)}
+.div{display:block;margin:6px auto 22px;max-width:min(420px,80%)}
+.sheet body{width:2700px}.sheet main{background:linear-gradient(#0009,#0009),url(assets/hud/ui/table.webp) center/cover}.sheet header,.sheet .tools{display:none}.sheet main{max-width:none;padding:44px 40px 20px}.sheet .grid{grid-template-columns:repeat(10,1fr);gap:26px 14px;padding:0}.sheet .plates{max-width:none}
+@media(max-width:600px){.grid{gap:28px 8px}nav button{padding:4px 9px;font-size:17px}nav img{height:28px;width:28px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style></head><body>
+<header><h1>Every card has two faces</h1><p>You draft the pale face to keep your friends alive. If you turn on them, the same deck comes back as the black one. Tap any card to turn it over.</p>
+<nav id="tabs" aria-label="Sets"></nav>
+<div class="tools"><button id="side" aria-pressed="false">Turn them all</button><button id="ink" aria-pressed="false">Pour ink</button></div></header>
+<main><div id="say"></div><div id="out"></div></main>
+<script type="module">{
+const [{ cards, scars }, L] = await Promise.all(['cards', 'levels'].map(f => fetch(`content/${f}.json`).then(r => r.json())))
+const $ = i => document.getElementById(i), esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`), I = n => `assets/hud/${n}.png`, SIGN = { Blade: 'claw', Ward: 'miss', Chant: 'book', Blood: 'heart' }, CI = { drowned: 'GC', horned: 'BG', masked: 'YS', faceless: 'CC', hungry: 'WW', sleeping: 'SL', key: 'OW', shared: 'fit' }
+const TABS = [['shared', 'Shared', 'fit', 'Anyone can be offered these.'], ['drowned', 'Drowned', 'GC', 'They move everything. Rings, tides, and who is standing where when it goes dark.'], ['horned', 'Horned', 'BG', 'Vigor is money. They spend their own on you, and later they spend yours.'], ['masked', 'Masked', 'YS', 'They play for later. You know something is coming. You are not told what.'], ['faceless', 'Faceless', 'CC', 'Whatever you do well, they do next.'], ['hungry', 'Hungry', 'WW', 'Better hurt, better alone, and they hate that about themselves.'], ['sleeping', 'Sleeping', 'SL', 'They do nothing on purpose, and it is terrifying when it pays.'], ['key', 'Key', 'OW', 'They have already read this page.'], ['forbidden', 'Forbidden', 'Necrophagy', 'Only somebody who has won as a god has these. The pale face always makes a friend pay.'], ['scars', 'Scars', 'pain', 'Dead cards you carry after Fading. None of them is only bad.'], ['relics', 'Relics', 'ritual', 'One after each guardian. The table decides who holds it. If the holder turns, it turns too.'], ['gifts', 'Gifts', 'Dreams', 'What the whisper offers. Every gift leaves an honest trace, and every trace has another explanation.'], ['embers', 'Embers', 'doom', 'What losing together and winning together buys. Options and stories, never a bigger number.']]
+let tab = 'shared', god = false, ink = false; const flipped = new Set()
+const words = t => esc(t).replace(/\[\+ (.+?)\]/g, ink ? '<b>$1</b>' : '').replace(/\{([^/}]*)\/([^}]*)\}/g, ink ? '<b>$2</b>' : '$1').replace(/\b1 (fewer )?(round|card|Ghoul)s\b/g, '1 $1$2'), pic = (set, i, n) => `<span class="pic" style="background-image:url(assets/cards/${set}.webp);background-position:${i % 8 / 7 * 100}% ${n > 8 ? Math.floor(i / 8) / (Math.ceil(n / 8) - 1) * 100 : 0}%"></span>`
+const body = (c, g, i, n) => { const f = g ? c.god : c.human; return `<h3 class="${f.name.length > 16 ? 'two' : ''}">${esc(f.name)}</h3>${pic(c.set, i * 2 + +g, n * 2)}<p class="${(ink ? f.inked : f.text).length > 84 ? 'long' : ''}">${words(f.raw)}</p><span class="cost">${c.cost}</span><span class="sign"><img src="${I(SIGN[c.sign])}" alt="${c.sign}"></span><span class="foot"><img src="${I(CI[(c.cult ?? 'shared').toLowerCase()])}" alt=""></span><span class="rare">${c.rarity}</span>` }
+const cardOf = (c, i, n, g) => `<button class="card ${g ? 'god' : ''}" data-i="${i}">${body(c, g, i, n)}</button>`, sheet = document.documentElement.classList.contains('sheet') || (new URLSearchParams(location.search).has('sheet') && !!document.documentElement.classList.add('sheet') | 1)
+const plate = (x, extra = '') => `<div class="plate">${x.icon ? `<img src="${I(x.icon)}" alt="">` : ''}<h3>${esc(x.name)}</h3><p>${esc(x.text)}</p>${extra}</div>`, step = (t, s) => `<h2 class="step">${t}<small>${s}</small></h2>`, div = '<img class="div" src="assets/hud/ui/divider.webp" alt="">'
+const levels = k => { const x = L.cults[k], a0 = Object.keys(L.cults).indexOf(k) * 3; return `<section class="levels">${div}${step('How they grow in one run', 'You begin with one power')}<div class="plates">${plate(x.power)}</div>${step('After the first guardian', 'Choose one rite')}<div class="plates">${x.rite.map(r => plate(r)).join('')}</div>${step('After the second, you are High Priest', 'Your power improves, and you swear one vow')}<div class="plates">${plate(x.priest)}${x.vow.map(r => plate(r)).join('')}</div>${step('If you turn', 'Ink poured into black faces decides which of these will answer')}<div class="plates">${x.aspect.map((a, i) => `<div class="asp">${pic('aspects', a0 + i, 21)}<h3>${esc(a.name)}</h3><p>${esc(a.text)}</p><p><i>${a.ink ? `Needs ${a.ink} bottles of black ink` : 'Always answers'}</i></p></div>`).join('')}</div></section>` }
+const VIEWS = {
+  scars: () => `<div class="grid">${scars.map((s, i) => `<div class="card"><h3 class="${s.name.length > 16 ? 'two' : ''}">${esc(s.name)}</h3>${pic('scars', i, 8)}<p class="${s.text.length > 84 ? 'long' : ''}">${esc(s.text)}</p></div>`).join('')}</div>`,
+  relics: () => `<div class="plates">${L.relics.map(r => plate({ name: r.name, text: r.human, icon: r.icon ?? { Skull: 'kill', Grimoire: 'archive', Sea_god_idol: 'cult', Bone_pile: 'pain', Desecration_token_1: 'DreadCurse' }[r.prop] ?? 'gate' }, `<p><i>In a god's hands:</i> ${esc(r.god)}</p>`)).join('')}</div>`,
+  gifts: () => `<div class="plates">${L.gifts.map(g => plate({ name: g.name, text: g.gift }, `<p><i>What friends see:</i> ${esc(g.trace)}</p><p><i>What you can blame:</i> ${esc(g.cover)}</p>`)).join('')}</div>`,
+  embers: () => ['Table', 'Cultist', 'Room', 'Ledger'].map(b => step(b, { Table: 'What can happen to all of you', Cultist: 'How you begin', Room: 'The place you keep coming back to', Ledger: 'What it remembers' }[b]) + `<div class="plates">${L.embers.filter(e => e.branch === b).map(e => plate(e, `<p><i>${e.cost} Embers</i></p>`)).join('')}</div>`).join('') + div + step('Only for gods', 'These cannot be bought') + `<div class="plates">${L.trophies.map(t => plate({ name: t.name, text: t.how }, `<p><i>${esc(t.get)}</i></p>`)).join('')}</div>`,
+}
+const set = () => cards.filter(c => c.set === tab)
+function draw() {
+  $('tabs').innerHTML = TABS.map(([k, n, i]) => `<button data-t="${k}" aria-pressed="${k === tab}"><img src="${I(i)}" alt="">${n}</button>`).join(''); const t = TABS.find(x => x[0] === tab), l = set(); $('say').innerHTML = `<h2>${t[1]}</h2>${t[3]}`
+  $('side').ariaPressed = god; $('ink').ariaPressed = ink; $('side').parentElement.hidden = !l.length; $('side').parentElement.style.display = l.length ? '' : 'none'
+  $('out').innerHTML = VIEWS[tab]?.() ?? `<div class="grid">${sheet ? Array.from({ length: Math.ceil(l.length / 10) }, (_, r) => [0, 1].map(g => { const row = l.slice(r * 10, r * 10 + 10); return row.map((c, j) => cardOf(c, r * 10 + j, l.length, !!g)).join('') + '<i></i>'.repeat(10 - row.length) }).join('')).join('') : l.map((c, i) => cardOf(c, i, l.length, god !== flipped.has(c.id))).join('')}</div>${L.cults[t[1]] ? levels(t[1]) : ''}`
+}
+$('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab = b.dataset.t; flipped.clear(); location.hash = tab; draw(); document.querySelector(`[data-t=${tab}]`).focus() } }
+$('side').onclick = () => { god = !god; flipped.clear(); draw() }; $('ink').onclick = () => { ink = !ink; draw() }
+$('out').onclick = e => { const b = e.target.closest('button.card'); if (!b) return; const l = set(), c = l[b.dataset.i]; flipped.has(c.id) ? flipped.delete(c.id) : flipped.add(c.id); b.classList.add('turn'); setTimeout(() => { const g = god !== flipped.has(c.id); b.classList.toggle('god', g); b.innerHTML = body(c, g, +b.dataset.i, l.length); b.classList.remove('turn') }, 160) }
+const go = () => { const h = location.hash.slice(1); if (TABS.some(t => t[0] === h) && h !== tab) { tab = h; flipped.clear(); draw() } }; addEventListener('hashchange', go); go(); draw(); window.ready = 1
+}</script></body></html>

@@ -1,0 +1,21 @@
+# The Drowned. Rings and tides: they decide where everything stands.
+1 B s | Hook and Line | Deal {5/8}. Pull it in one ring. | GCa Attack .28 | Reel Them In | Deal {6/9} to a human. Pull them to the Edge. | Deep Attack .3 & CCa Back
+1 W s | Sea Legs | Gain {5/8} Guard. You may move one ring. | GCa Step | Deep Water | Gain {7/10} Guard. Push a human out one ring. | Deep Stagger .55
+2 C u | Low Tide | Push every enemy at the Edge into the Dark. [+ Draw 1.] | GCp Attack .38 | High Tide | Move every human to the Edge. Deal {9/13} to every human. | Cth Enter .5
+1 C u | Drowned Hymn | Draw 1. The next Chorus counts {double/triple}. | GCp Chant .7 | Undertow | The next Chorus the humans make is yours. [+ Draw 1.] | Cth Ready
+1 B c | Break Like a Wave | Deal {4/6} to every enemy in one ring. | GCp Attack .5 | Break Like a Wave | Deal {5/7} to every human. Push every human out one ring. | Shog Attack .45
+0 C c | Taste the Salt | Draw 1. If an enemy moved this round, draw {1/2} more. | GCa Listen .2 | Taste the Salt | Draw 1. If a human moved this round, draw {1/2} more. | Deep Trick .3
+1 W c | Net of Knots | A friend gains {5/8} Guard. An enemy cannot change rings this round. | GCa Help .32 & Deep Stagger .4 | Net of Hands | A human cannot change rings for {2/3} rounds. Gain 5 Guard. | Shog Trick .45
+1 H c | Brackish Blood | Lose 3 Vigor. A friend heals {9/13}. | GCa Blood .4 | Something in the Water | Every human bleeds {2/3}. | Deep Ready
+1 B c | Harpoon | Deal {7/10}. This can reach the Dark. | GCa Attack .5 & Deep Stagger .1 | Claw From Below | Deal {8/12} to a human. This ignores Guard. | Deep Attack .55
+1 W c | Hold Your Breath | Gain {7/10} Guard. If you are at the Edge, all three gain 3 Guard. | GCp Guard .5 & GCa Guard .6 | Hold Them Under | A human draws {1/2} fewer cards next round. Gain 6 Guard. | Star Ready & GCa Fall
+0 B c | Skipping Stone | Deal {2/3} to an enemy in each ring. | GCa Step .2 | Ripples | Deal {3/5} to a human. Next round, deal {3/5} to them. | Shog Ready
+1 C c | Moon Over Innsmouth | All three may move one ring. Draw {1/2}. | GCp Stay | They Are Coming Up | Summon a Deep One. [+ It attacks at once.] | Deep Enter .5
+2 B u | Riptide | Deal {8/11}. Push it out one ring. If it was already in the Dark, deal {8/11} more. | GCp Step .5 & Bya Stagger .1 | Riptide | Deal {9/13} to a human. If they are at the Edge, deal {5/7} more. | Star Attack .4
+1 H u | Sea Change | Swap rings with a friend. Both of you heal {5/8}. | GCa Back & GCp Step | Sea Change | Two humans swap hands. [+ Burn a card from each.] | Cth Lay
+2 W u | The Tide Holds | Nobody loses Guard at the end of this round. Gain {4/7} Guard. | GCp Guard .3 & YSa Guard .5 | The Tide Does Not | Remove all Guard from every human. Gain {6/10} Guard. | Star Attack .3
+1 C u | Message in a Bottle | Put a card from your hand into a friend's hand. It costs 0 this round. [+ Draw 1.] | GCa Help .55 & WWa Listen | Return to Sender | Take the last card a human played into your hand. [+ It costs 0.] | Shog Trick .55
+3 C r | He Dreams of Us | Every enemy sleeps through its next plan. Burn this. [+ Draw 2.] | GCp Turn .5 | We Dream of Him | Every human plays only {2/1} cards next round. | Cth Gloat .5
+2 B r | R'lyeh Rises | Deal {9/12} to every enemy. Deal double to enemies in the Dark. | GCp Win .6 | R'lyeh Rises | Deal {10/14} to every human. The outer ring is gone for this fight. | Cth Enter .62
+1 H r | Give Me to the Sea | Lose {10/6} Vigor. Each friend draws 2 and gains 1 Nerve. | GCa Turn .6 | Give Them to the Sea | A human loses half their Vigor. Burn this. [+ Heal 10.] | Cth Attack .55
+2 W r | The Drowned Bell | This fight: whenever an enemy changes rings, all three gain {2/3} Guard. | GCp Listen .5 | The Drowned Bell | This fight: whenever a human changes rings, deal {3/5} to them. | Star Enter .5

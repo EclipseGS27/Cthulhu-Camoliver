@@ -1,0 +1,21 @@
+# The Key. They have already read this page.
+1 C s | Peek | Look at your next {3/5} cards. Draw one. | OWa Listen | Already Seen | Look at a human's next {3/5} cards. Burn one. | Yog Gloat .3
+1 B s | Before You Blink | Deal {5/7}. This happens before the enemies act, even if you are Fading. | OWa Attack .3 | Before You Blink | Deal {6/9} to a human before they play. | Spawn Attack .3
+1 W c | I Moved It | Gain {5/8} Guard. Move an attack from a friend to you. | OWp Guard & GCa Back .6 | I Moved You | Swap two humans' rings. Gain {6/9} Guard. | Spawn Trick .28
+0 C c | Loose Thread | Put a card from your hand on top of your deck. Draw {1/2}. | OWa Chant | Loose Thread | Put a card from a human's hand on top of their deck. [+ Draw 1.] | Mut Ready
+1 B c | Door in the Wall | Deal {6/9}. This can reach the Dark. | OWp Attack .45 | Door in the Wall | Deal {7/10} to a human. This ignores Guard. | Abom Attack .4
+1 H c | Undo the Wound | A friend heals what they lost this round, up to {9/14}. | OWp Help .55 & YSa Fading .75 | Do It Again | The last damage a human took happens again, up to {9/14}. | Abom Attack .58
+1 C c | Tomorrow's Paper | See the next enemy's plan early. All three draw {1/2}. | OWa Stay | Tomorrow's Paper | See every human's hand next round. [+ Draw 1.] | Yog Lay .3
+1 W c | Folded Space | You and a friend may swap rings. Both gain {4/6} Guard. | OWa Help .4 & OWp Step | Folded Space | Until next round, attacks on you from the {Edge/Light and Edge} miss. | Spawn Ready
+0 B c | Yesterday's Knife | Deal {3/5}. If you played this last round, deal {3/5} more. | OWa Attack .55 | Yesterday's Knife | Deal {4/6} to whoever you hurt last round. | Mut Attack .28
+1 H c | Lend Me an Hour | Take 1 Nerve from next round. A friend draws {1/2}. | OWa Blood | Lend Me a Year | A human loses {2/3} Vigor each round this finale. | Mut Stagger .2
+1 C c | Read Ahead | Look at the next {2/4} rewards. Choose their order. | OWp Listen .3 | Skip Ahead | The candle loses 1 wax. Draw {1/2}. | Abom Ready
+2 C u | Say It Again | Your next card this round happens twice. [+ Draw 1.] | OWp Chant .6 | Say It Again | Your next card happens again next round. [+ Draw 1.] | Yog Attack .4
+1 W u | It Missed | Cancel one attack on a friend. Burn this. [+ Draw 1.] | OWp Guard .55 & Spawn Attack .45 | You Missed | Cancel the next card a human plays on you. [+ Draw 1.] | Abom Trick .55
+2 B u | Two Places at Once | Deal {7/10} to two different enemies. | OWa Attack .48 & OWp Attack .55 | Two Places at Once | Deal {8/11} to every human in two rings. | Spawn Attack .5
+1 C u | The Wrong Order | The enemies act in the order you choose. [+ Draw 1.] | OWp Stay | The Wrong Order | Your cards turn over before the humans play. [+ Draw 1.] | Yog Caught .5
+1 H u | Older Than You | Trade {5/3} Vigor for a look at one friend's gifts. Only if they agree. | OWa Blood .7 & SLa Stay | Older Than You | Every human loses {1/2} Nerve or 6 Vigor. They choose. | Mut Enter .3
+3 C r | Turn the Key | Take this round again from the start. Burn this. [+ Draw 1.] | OWp Turn .55 | Turn the Key | The last round happens again. Burn this. [+ Gain 1 Nerve.] | Yog Gloat .5
+2 W r | All Doors Open | This fight: distance does not matter for all three. [+ All three gain 4 Guard.] | OWa Turn .6 | All Doors Close | This fight: humans can only play cards on their own ring. [+ Deal 4 to every human.] | Yog Enter .52
+1 B r | It Already Hit | Deal {10/14}. This cannot be stopped by anything. | OWp Attack .6 & Mut Stagger .1 | It Already Hit | Deal {11/15} to a human. This cannot be stopped by anything. | Yog Attack .57
+0 C r | You Will Say Yes | Write a prediction. If it comes true this fight, all three draw {2/3}. | OWp Win .6 | You Will Say Yes | Guess the next Sign a human plays. If you are right, they take {12/18}. | Yog Ready .7
